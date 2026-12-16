@@ -127,6 +127,8 @@ int sensors_read_distance_mm(int32_t *mm)
 
     qsort(samples, n, sizeof(samples[0]), cmp_i32);
     *mm = samples[n / 2];
+    LOG_DBG("distance samples: n=%d min=%d median=%d max=%d", n, samples[0], *mm,
+            samples[n - 1]);
     return 0;
 }
 

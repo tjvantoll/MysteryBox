@@ -267,6 +267,7 @@ static void backstop_check(void)
         return;
     }
     calibrate_if_needed(d);
+    LOG_INF("distance %d mm (empty %d, mail below %d)", d, empty_mm, empty_mm - cfg.mail_mm);
 
     if (has_mail(d) != mail) {
         backstop_count++;
