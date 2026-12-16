@@ -1,0 +1,19 @@
+{
+  "name": "example-fast-base",
+  "board": {
+    "id": "notecarrier-f-v1.5+swan-v3.0"
+  },
+  "split_above_pcb_top": 1.5,
+  "wall": 1.6,
+  "floor": 1.2,
+  "standoff": {
+    "height": 3.0
+  },
+  "text": {
+    "string": "MYSTERY BOX",
+    "size": 8,
+    "depth": 0.6,
+    "u": 25.4,
+    "v": 51.5
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "example-notecarrier-cx",
+  "board": {
+    "id": "notecarrier-cx-v1.7",
+    "step": "boards/step/notecarrier-cx-v1.7.step"
+  },
+  "split_above_pcb_top": 2.0,
+  "cutouts": [
+    {
+      "label": "Qwiic J1 cable (vertical connector)",
+      "face": "top",
+      "u": 4.2,
+      "v": 27.75,
+      "w": 7.0,
+      "h": 5.0,
+      "r": 1.0
+    },
+    {
+      "label": "LED_BUILTIN LD2 window",
+      "face": "top",
+      "u": 64.6,
+      "v": 27.4,
+      "shape": "round",
+      "d": 1.6
+    },
+    {
+      "label": "Charge LED LD1 window",
+      "face": "top",
+      "u": 69.3,
+      "v": 20.0,
+      "shape": "round",
+      "d": 1.6
+    },
+    {
+      "label": "Nano-SIM card slot (card protrudes 0.63 mm past the back edge in the STEP)",
+      "face": "back",
+      "u": 56.55,
+      "z": 0.75,
+      "w": 9.8,
+      "h": 1.6,
+      "r": 0.5
+    }
+  ],
+  "text": {
+    "string": "MYSTERY BOX",
+    "size": 6,
+    "depth": 0.6,
+    "u": 36,
+    "v": 19
+  }
+}

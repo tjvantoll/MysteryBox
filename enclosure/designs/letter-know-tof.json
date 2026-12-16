@@ -1,0 +1,36 @@
+{
+  "name": "letter-know-tof",
+  "board": {
+    "id": "adafruit-vl53l1x-3967",
+    "step": "boards/step/adafruit/adafruit-3967-vl53l1x.step"
+  },
+  "cutouts": [
+    {
+      "label": "Mount screw (opening 3.6 for M3 / #6; head under the board, below 3.5 mm) or use VHB tape",
+      "face": "bottom",
+      "u": 12.7,
+      "v": 8.89,
+      "shape": "round",
+      "d": 2.0
+    },
+    {
+      "label": "VL53L1X window 6.0 x 9.0: datasheet DS12385 Fig. 19 exclusion cones (RTN 39.6 deg from d1.08, EMT 36.5 deg from d0.84, centres 3.0 apart) need 4.75 x 7.75 at the cap face 5.1 above the module, plus about 0.6 per side for board float",
+      "face": "top",
+      "u": 12.7,
+      "v": 8.86,
+      "w": 4.4,
+      "h": 7.4,
+      "r": 1.0
+    }
+  ],
+  "split_above_pcb_top": 2.0,
+  "wall": 1.6,
+  "floor": 1.6,
+  "standoff": {
+    "height": 4
+  },
+  "hold_down": {
+    "gap": 0.2
+  },
+  "fit_tolerance": 0.15
+}

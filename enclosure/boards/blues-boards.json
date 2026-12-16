@@ -1,0 +1,4935 @@
+{
+ "notecarrier-f-v1.5": {
+  "name": "Notecarrier F v1.5 (Feather socket)",
+  "pcb": [
+   50.8,
+   103.0,
+   1.6
+  ],
+  "holes": [
+   {
+    "x": 3.4,
+    "y": 3.5,
+    "d": 3.3
+   },
+   {
+    "x": 47.4,
+    "y": 3.5,
+    "d": 3.3
+   },
+   {
+    "x": 3.4,
+    "y": 99.5,
+    "d": 3.3
+   },
+   {
+    "x": 47.4,
+    "y": 99.5,
+    "d": 3.3
+   }
+  ],
+  "max_component_height_top": 5.92,
+  "max_component_height_bottom": 2.64,
+  "notecard_seat": {
+   "m2_center": [
+    25.4,
+    40.0
+   ],
+   "standoff": [
+    25.4,
+    74.75
+   ],
+   "card_axis": "+y",
+   "card_bottom_z": 2.61,
+   "card_footprint_30x42": [
+    10.4,
+    39.5,
+    40.4,
+    81.5
+   ],
+   "standoff_hole_d": 3.7
+  },
+  "connectors": [
+   {
+    "name": "USB-C (Notecard USB, power + serial)",
+    "edge": "front",
+    "offset": 14.9,
+    "z_center_above_pcb_top": 1.24,
+    "w": 8.94,
+    "h": 4.16,
+    "overhang": 1.38,
+    "z_range": [
+     -0.84,
+     3.32
+    ],
+    "bbox_xy": [
+     10.43,
+     -1.38,
+     19.37,
+     6.22
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "Qwiic J7 (JST SH 4-pin)",
+    "edge": "front",
+    "offset": 26.7,
+    "z_center_above_pcb_top": 1.47,
+    "w": 6.0,
+    "h": 2.95,
+    "overhang": 0.01,
+    "z_range": [
+     -0.01,
+     2.94
+    ],
+    "bbox_xy": [
+     23.7,
+     -0.01,
+     29.7,
+     4.94
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "Qwiic J8 (JST SH 4-pin)",
+    "edge": "front",
+    "offset": 36.4,
+    "z_center_above_pcb_top": 1.47,
+    "w": 6.0,
+    "h": 2.95,
+    "overhang": 0.01,
+    "z_range": [
+     -0.01,
+     2.94
+    ],
+    "bbox_xy": [
+     33.4,
+     -0.01,
+     39.4,
+     4.94
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "JST PH J1 V+ (external DC input)",
+    "edge": "back",
+    "offset": 13.4,
+    "z_center_above_pcb_top": 2.8,
+    "w": 7.9,
+    "h": 5.6,
+    "overhang": 0.01,
+    "z_range": [
+     0.0,
+     5.6
+    ],
+    "bbox_xy": [
+     9.45,
+     94.4,
+     17.35,
+     103.01
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "JST PH J3 VBAT (LiPo)",
+    "edge": "back",
+    "offset": 25.4,
+    "z_center_above_pcb_top": 2.8,
+    "w": 7.9,
+    "h": 5.6,
+    "overhang": 0.01,
+    "z_range": [
+     0.0,
+     5.6
+    ],
+    "bbox_xy": [
+     21.45,
+     94.4,
+     29.35,
+     103.01
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "JST PH J2 VSOLAR (solar)",
+    "edge": "back",
+    "offset": 37.4,
+    "z_center_above_pcb_top": 2.8,
+    "w": 7.9,
+    "h": 5.6,
+    "overhang": 0.01,
+    "z_range": [
+     0.0,
+     5.6
+    ],
+    "bbox_xy": [
+     33.45,
+     94.4,
+     41.35,
+     103.01
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   }
+  ],
+  "notes": "Portrait frame: 50.8 wide (x) by 103 long (y); the Feather area is the y 8.7-32 band, the Notecard area y 36-82. Datasheet: 'PCB Dimensions: 103mm x 51mm', 'Center of Mounting Holes (Notecarrier): 99mm x 47mm', '(Feather): 11mm x 49mm and 29mm x 49mm' (edge to hole centre). Exact values from KiCad: corner holes 3.3 at x 3.4/47.4, y 3.5/99.5; Feather holes 2.54 at x 2.54/48.26, y 11.11/28.96 (the datasheet's '49' is 48.26 in KiCad). Corner radius 2.54. PCB thickness: KiCad 1.59988, STEP 1.61. Top height 5.92 = seated Notecard (card bottom 2.61 + 0.96 PCB + 2.35 parts); carrier alone is 5.60 (JST PH). M2.5x4 Notecard screw head reaches about 5.81. Bottom 2.64 = SMB diodes (slide switches 2.50). The 1x24 breakout header rows J9/J10 (x 1.4 and 49.4, y 34.6-93.0) are not modelled in the STEP. No LEDs on the carrier. With a Feather seated see notecarrier-f-v1.5+swan-v3.0 / +cygnet-v1.2.",
+  "source": "https://dev.blues.io/datasheets/notecarrier-datasheet/notecarrier-f-v1-5/ ; https://github.com/blues/note-hardware/blob/master/Notecarrier-F/v1.5/2201-139_Dimensions.PDF ; https://github.com/blues/note-hardware/blob/master/Notecarrier-F/v1.5/KiCad_format/Notecarrier-F.kicad_pcb ; https://github.com/blues/note-hardware/blob/master/Notecarrier-F/v1.5/Notecarier-F.step",
+  "confidence": "datasheet",
+  "feather_holes": [
+   {
+    "x": 2.54,
+    "y": 11.11,
+    "d": 2.54
+   },
+   {
+    "x": 48.26,
+    "y": 11.11,
+    "d": 2.54
+   },
+   {
+    "x": 2.54,
+    "y": 28.96,
+    "d": 2.54
+   },
+   {
+    "x": 48.26,
+    "y": 28.96,
+    "d": 2.54
+   }
+  ],
+  "other_features": [
+   {
+    "name": "Notecard reset button SW2 (EVP-BB2A9B000, top)",
+    "access": "top",
+    "x": 10.5,
+    "y": 36.9,
+    "w": 2.64,
+    "d": 0.75,
+    "h": 0.54,
+    "z_range": [
+     -0.03,
+     0.51
+    ],
+    "bbox_xy": [
+     9.18,
+     36.52,
+     11.82,
+     37.27
+    ],
+    "src": "KiCad Notecarrier-F/v1.5/KiCad_format/Notecarrier-F.kicad_pcb",
+    "note": "x/y from KiCad pads; height from the same part in the NOTE-WBGLWT STEP"
+   },
+   {
+    "name": "GPS active/passive slide switch SW1 (CJS-1200TA, bottom)",
+    "access": "bottom",
+    "x": 36.0,
+    "y": 50.7,
+    "w": 5.4,
+    "d": 2.8,
+    "h": 2.5,
+    "z_range": [
+     -4.11,
+     -1.61
+    ],
+    "bbox_xy": [
+     33.3,
+     49.3,
+     38.7,
+     52.1
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step",
+    "note": "actuator direction not checked"
+   },
+   {
+    "name": "ATTN / F_EN enable slide switch SW3 (CJS-1200TA, bottom)",
+    "access": "bottom",
+    "x": 26.6,
+    "y": 50.7,
+    "w": 5.4,
+    "d": 2.8,
+    "h": 2.5,
+    "z_range": [
+     -4.11,
+     -1.61
+    ],
+    "bbox_xy": [
+     23.9,
+     49.3,
+     29.3,
+     52.1
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step",
+    "note": "actuator direction not checked"
+   },
+   {
+    "name": "Nano-SIM socket J5 (SF72S006, bottom)",
+    "access": "bottom",
+    "x": 42.2,
+    "y": 19.98,
+    "w": 13.1,
+    "d": 11.17,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     35.65,
+     14.4,
+     48.75,
+     25.57
+    ],
+    "src": "KiCad Notecarrier-F/v1.5/KiCad_format/Notecarrier-F.kicad_pcb",
+    "note": "KiCad pad extent only; not modelled in the STEP; card insertion direction not checked"
+   },
+   {
+    "name": "Notecard M.2 slot J6 (MDT420E01001)",
+    "access": "top",
+    "x": 25.4,
+    "y": 40.02,
+    "w": 21.9,
+    "d": 8.7,
+    "h": 4.78,
+    "z_range": [
+     -0.6,
+     4.18
+    ],
+    "bbox_xy": [
+     14.45,
+     35.67,
+     36.35,
+     44.37
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "Feather socket 16-pin (CES-116)",
+    "access": "top",
+    "x": 25.4,
+    "y": 30.56,
+    "w": 40.64,
+    "d": 3.04,
+    "h": 8.33,
+    "z_range": [
+     -3.24,
+     5.09
+    ],
+    "bbox_xy": [
+     5.08,
+     29.04,
+     45.72,
+     32.08
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "Feather socket 12-pin (CES-112)",
+    "access": "top",
+    "x": 20.32,
+    "y": 10.24,
+    "w": 30.48,
+    "d": 3.04,
+    "h": 8.33,
+    "z_range": [
+     -3.24,
+     5.09
+    ],
+    "bbox_xy": [
+     5.08,
+     8.72,
+     35.56,
+     11.76
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   }
+  ]
+ },
+ "notecarrier-f-v1.5+swan-v3.0": {
+  "name": "Notecarrier F v1.5 with Swan v3.0 seated (stack)",
+  "pcb": [
+   50.8,
+   103.0,
+   1.6
+  ],
+  "holes": [
+   {
+    "x": 3.4,
+    "y": 3.5,
+    "d": 3.3
+   },
+   {
+    "x": 47.4,
+    "y": 3.5,
+    "d": 3.3
+   },
+   {
+    "x": 3.4,
+    "y": 99.5,
+    "d": 3.3
+   },
+   {
+    "x": 47.4,
+    "y": 99.5,
+    "d": 3.3
+   }
+  ],
+  "max_component_height_top": 14.99,
+  "max_component_height_bottom": 2.64,
+  "notecard_seat": {
+   "m2_center": [
+    25.4,
+    40.0
+   ],
+   "standoff": [
+    25.4,
+    74.75
+   ],
+   "card_axis": "+y",
+   "card_bottom_z": 2.61,
+   "card_footprint_30x42": [
+    10.4,
+    39.5,
+    40.4,
+    81.5
+   ],
+   "standoff_hole_d": 3.7
+  },
+  "connectors": [
+   {
+    "name": "USB-C (Notecard USB, power + serial)",
+    "edge": "front",
+    "offset": 14.9,
+    "z_center_above_pcb_top": 1.24,
+    "w": 8.94,
+    "h": 4.16,
+    "overhang": 1.38,
+    "z_range": [
+     -0.84,
+     3.32
+    ],
+    "bbox_xy": [
+     10.43,
+     -1.38,
+     19.37,
+     6.22
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "Qwiic J7 (JST SH 4-pin)",
+    "edge": "front",
+    "offset": 26.7,
+    "z_center_above_pcb_top": 1.47,
+    "w": 6.0,
+    "h": 2.95,
+    "overhang": 0.01,
+    "z_range": [
+     -0.01,
+     2.94
+    ],
+    "bbox_xy": [
+     23.7,
+     -0.01,
+     29.7,
+     4.94
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "Qwiic J8 (JST SH 4-pin)",
+    "edge": "front",
+    "offset": 36.4,
+    "z_center_above_pcb_top": 1.47,
+    "w": 6.0,
+    "h": 2.95,
+    "overhang": 0.01,
+    "z_range": [
+     -0.01,
+     2.94
+    ],
+    "bbox_xy": [
+     33.4,
+     -0.01,
+     39.4,
+     4.94
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "JST PH J1 V+ (external DC input)",
+    "edge": "back",
+    "offset": 13.4,
+    "z_center_above_pcb_top": 2.8,
+    "w": 7.9,
+    "h": 5.6,
+    "overhang": 0.01,
+    "z_range": [
+     0.0,
+     5.6
+    ],
+    "bbox_xy": [
+     9.45,
+     94.4,
+     17.35,
+     103.01
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "JST PH J3 VBAT (LiPo)",
+    "edge": "back",
+    "offset": 25.4,
+    "z_center_above_pcb_top": 2.8,
+    "w": 7.9,
+    "h": 5.6,
+    "overhang": 0.01,
+    "z_range": [
+     0.0,
+     5.6
+    ],
+    "bbox_xy": [
+     21.45,
+     94.4,
+     29.35,
+     103.01
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "JST PH J2 VSOLAR (solar)",
+    "edge": "back",
+    "offset": 37.4,
+    "z_center_above_pcb_top": 2.8,
+    "w": 7.9,
+    "h": 5.6,
+    "overhang": 0.01,
+    "z_range": [
+     0.0,
+     5.6
+    ],
+    "bbox_xy": [
+     33.45,
+     94.4,
+     41.35,
+     103.01
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "Swan micro-USB (MCU USB)",
+    "edge": "right",
+    "offset": 20.4,
+    "z_center_above_pcb_top": 10.12,
+    "w": 7.92,
+    "h": 3.36,
+    "overhang": 0.51,
+    "z_range": [
+     8.44,
+     11.79
+    ],
+    "bbox_xy": [
+     45.29,
+     16.44,
+     51.31,
+     24.36
+    ],
+    "src": "Swan STEP v3.0 mapped onto the F frame"
+   }
+  ],
+  "notes": "Stack estimate. Swan rests on the F Feather sockets: socket top 5.09 (F STEP) + Swan male-header plastic 2.34 (Swan STEP) puts the Swan PCB bottom at 7.43 and its top at 9.03 above the F top. Tallest Swan part 5.97 (SWD header area) -> 14.99. The Swan is rotated 180 deg on the F: its micro-USB faces the F RIGHT edge (x 50.8) at y 20.4, about 8.4-11.8 above the F top; its battery JST faces the F front edge but sits 9.2 inboard. Swan footprint on the F: x 0-50.8, y 8.97-31.83. Assumes the header plastic seats on the socket top; check on the real stack.",
+  "source": "https://dev.blues.io/datasheets/notecarrier-datasheet/notecarrier-f-v1-5/ ; https://github.com/blues/note-hardware/blob/master/Notecarrier-F/v1.5/2201-139_Dimensions.PDF ; https://github.com/blues/note-hardware/blob/master/Notecarrier-F/v1.5/KiCad_format/Notecarrier-F.kicad_pcb ; https://github.com/blues/note-hardware/blob/master/Notecarrier-F/v1.5/Notecarier-F.step ; https://github.com/blues/note-hardware/blob/master/Swan/v3.0/Feather/Swan%20Feather%203D%20model%20v3.0.stp",
+  "confidence": "estimated",
+  "feather_holes": [
+   {
+    "x": 2.54,
+    "y": 11.11,
+    "d": 2.54
+   },
+   {
+    "x": 48.26,
+    "y": 11.11,
+    "d": 2.54
+   },
+   {
+    "x": 2.54,
+    "y": 28.96,
+    "d": 2.54
+   },
+   {
+    "x": 48.26,
+    "y": 28.96,
+    "d": 2.54
+   }
+  ],
+  "other_features": [
+   {
+    "name": "Notecard reset button SW2 (EVP-BB2A9B000, top)",
+    "access": "top",
+    "x": 10.5,
+    "y": 36.9,
+    "w": 2.64,
+    "d": 0.75,
+    "h": 0.54,
+    "z_range": [
+     -0.03,
+     0.51
+    ],
+    "bbox_xy": [
+     9.18,
+     36.52,
+     11.82,
+     37.27
+    ],
+    "src": "KiCad Notecarrier-F/v1.5/KiCad_format/Notecarrier-F.kicad_pcb",
+    "note": "x/y from KiCad pads; height from the same part in the NOTE-WBGLWT STEP"
+   },
+   {
+    "name": "GPS active/passive slide switch SW1 (CJS-1200TA, bottom)",
+    "access": "bottom",
+    "x": 36.0,
+    "y": 50.7,
+    "w": 5.4,
+    "d": 2.8,
+    "h": 2.5,
+    "z_range": [
+     -4.11,
+     -1.61
+    ],
+    "bbox_xy": [
+     33.3,
+     49.3,
+     38.7,
+     52.1
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step",
+    "note": "actuator direction not checked"
+   },
+   {
+    "name": "ATTN / F_EN enable slide switch SW3 (CJS-1200TA, bottom)",
+    "access": "bottom",
+    "x": 26.6,
+    "y": 50.7,
+    "w": 5.4,
+    "d": 2.8,
+    "h": 2.5,
+    "z_range": [
+     -4.11,
+     -1.61
+    ],
+    "bbox_xy": [
+     23.9,
+     49.3,
+     29.3,
+     52.1
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step",
+    "note": "actuator direction not checked"
+   },
+   {
+    "name": "Nano-SIM socket J5 (SF72S006, bottom)",
+    "access": "bottom",
+    "x": 42.2,
+    "y": 19.98,
+    "w": 13.1,
+    "d": 11.17,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     35.65,
+     14.4,
+     48.75,
+     25.57
+    ],
+    "src": "KiCad Notecarrier-F/v1.5/KiCad_format/Notecarrier-F.kicad_pcb",
+    "note": "KiCad pad extent only; not modelled in the STEP; card insertion direction not checked"
+   },
+   {
+    "name": "Notecard M.2 slot J6 (MDT420E01001)",
+    "access": "top",
+    "x": 25.4,
+    "y": 40.02,
+    "w": 21.9,
+    "d": 8.7,
+    "h": 4.78,
+    "z_range": [
+     -0.6,
+     4.18
+    ],
+    "bbox_xy": [
+     14.45,
+     35.67,
+     36.35,
+     44.37
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "Feather socket 16-pin (CES-116)",
+    "access": "top",
+    "x": 25.4,
+    "y": 30.56,
+    "w": 40.64,
+    "d": 3.04,
+    "h": 8.33,
+    "z_range": [
+     -3.24,
+     5.09
+    ],
+    "bbox_xy": [
+     5.08,
+     29.04,
+     45.72,
+     32.08
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "Feather socket 12-pin (CES-112)",
+    "access": "top",
+    "x": 20.32,
+    "y": 10.24,
+    "w": 30.48,
+    "d": 3.04,
+    "h": 8.33,
+    "z_range": [
+     -3.24,
+     5.09
+    ],
+    "bbox_xy": [
+     5.08,
+     8.72,
+     35.56,
+     11.76
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "Swan JST PH battery (plug enters toward the F front edge, 9.2 inboard)",
+    "access": "inside",
+    "x": 40.27,
+    "y": 13.5,
+    "w": 7.9,
+    "d": 8.6,
+    "h": 5.6,
+    "z_range": [
+     9.04,
+     14.64
+    ],
+    "bbox_xy": [
+     36.32,
+     9.2,
+     44.22,
+     17.8
+    ],
+    "src": "Swan STEP v3.0 mapped onto the F frame",
+    "note": "negative overhang = the plug face is this far inside the F front edge"
+   },
+   {
+    "name": "Swan Qwiic (vertical, top entry)",
+    "access": "top",
+    "x": 15.33,
+    "y": 14.12,
+    "w": 6.0,
+    "d": 3.6,
+    "h": 4.32,
+    "z_range": [
+     9.03,
+     13.35
+    ],
+    "bbox_xy": [
+     12.33,
+     12.32,
+     18.33,
+     15.92
+    ],
+    "src": "Swan STEP v3.0 mapped onto the F frame"
+   },
+   {
+    "name": "Swan SWD header (FTSH-107, 2x7 1.27 mm)",
+    "access": "top",
+    "x": 5.5,
+    "y": 20.39,
+    "w": 5.84,
+    "d": 8.89,
+    "h": 5.97,
+    "z_range": [
+     9.03,
+     15.0
+    ],
+    "bbox_xy": [
+     2.58,
+     15.95,
+     8.42,
+     24.84
+    ],
+    "src": "Swan STEP v3.0 mapped onto the F frame"
+   },
+   {
+    "name": "Swan button at Swan front-left corner",
+    "access": "top",
+    "x": 47.66,
+    "y": 27.39,
+    "w": 4.6,
+    "d": 3.2,
+    "h": 2.57,
+    "z_range": [
+     8.96,
+     11.53
+    ],
+    "bbox_xy": [
+     45.36,
+     25.79,
+     49.96,
+     28.99
+    ],
+    "src": "Swan STEP v3.0 mapped onto the F frame",
+    "note": "role (BOOT/RESET/USER) not checked for Swan"
+   },
+   {
+    "name": "Swan button at Swan front-right corner",
+    "access": "top",
+    "x": 3.35,
+    "y": 28.48,
+    "w": 5.23,
+    "d": 5.24,
+    "h": 2.57,
+    "z_range": [
+     8.96,
+     11.53
+    ],
+    "bbox_xy": [
+     0.74,
+     25.86,
+     5.97,
+     31.1
+    ],
+    "src": "Swan STEP v3.0 mapped onto the F frame",
+    "note": "role (BOOT/RESET/USER) not checked for Swan"
+   },
+   {
+    "name": "Swan button at Swan back-right corner",
+    "access": "top",
+    "x": 3.35,
+    "y": 12.31,
+    "w": 5.23,
+    "d": 5.24,
+    "h": 2.57,
+    "z_range": [
+     8.96,
+     11.53
+    ],
+    "bbox_xy": [
+     0.74,
+     9.69,
+     5.97,
+     14.93
+    ],
+    "src": "Swan STEP v3.0 mapped onto the F frame",
+    "note": "role (BOOT/RESET/USER) not checked for Swan"
+   },
+   {
+    "name": "Swan LED near micro-USB",
+    "access": "top",
+    "x": 42.91,
+    "y": 20.4,
+    "w": 1.01,
+    "d": 0.5,
+    "h": 0.45,
+    "z_range": [
+     9.03,
+     9.47
+    ],
+    "bbox_xy": [
+     42.4,
+     20.15,
+     43.41,
+     20.65
+    ],
+    "src": "Swan STEP v3.0 mapped onto the F frame",
+    "note": "colour/role not checked"
+   },
+   {
+    "name": "Swan LED near JST",
+    "access": "top",
+    "x": 30.4,
+    "y": 13.18,
+    "w": 0.5,
+    "d": 1.01,
+    "h": 0.45,
+    "z_range": [
+     9.03,
+     9.47
+    ],
+    "bbox_xy": [
+     30.15,
+     12.67,
+     30.65,
+     13.68
+    ],
+    "src": "Swan STEP v3.0 mapped onto the F frame",
+    "note": "colour/role not checked"
+   }
+  ]
+ },
+ "notecarrier-f-v1.5+cygnet-v1.2": {
+  "name": "Notecarrier F v1.5 with Cygnet v1.2 seated (stack)",
+  "pcb": [
+   50.8,
+   103.0,
+   1.6
+  ],
+  "holes": [
+   {
+    "x": 3.4,
+    "y": 3.5,
+    "d": 3.3
+   },
+   {
+    "x": 47.4,
+    "y": 3.5,
+    "d": 3.3
+   },
+   {
+    "x": 3.4,
+    "y": 99.5,
+    "d": 3.3
+   },
+   {
+    "x": 47.4,
+    "y": 99.5,
+    "d": 3.3
+   }
+  ],
+  "max_component_height_top": 15.28,
+  "max_component_height_bottom": 2.64,
+  "notecard_seat": {
+   "m2_center": [
+    25.4,
+    40.0
+   ],
+   "standoff": [
+    25.4,
+    74.75
+   ],
+   "card_axis": "+y",
+   "card_bottom_z": 2.61,
+   "card_footprint_30x42": [
+    10.4,
+    39.5,
+    40.4,
+    81.5
+   ],
+   "standoff_hole_d": 3.7
+  },
+  "connectors": [
+   {
+    "name": "USB-C (Notecard USB, power + serial)",
+    "edge": "front",
+    "offset": 14.9,
+    "z_center_above_pcb_top": 1.24,
+    "w": 8.94,
+    "h": 4.16,
+    "overhang": 1.38,
+    "z_range": [
+     -0.84,
+     3.32
+    ],
+    "bbox_xy": [
+     10.43,
+     -1.38,
+     19.37,
+     6.22
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "Qwiic J7 (JST SH 4-pin)",
+    "edge": "front",
+    "offset": 26.7,
+    "z_center_above_pcb_top": 1.47,
+    "w": 6.0,
+    "h": 2.95,
+    "overhang": 0.01,
+    "z_range": [
+     -0.01,
+     2.94
+    ],
+    "bbox_xy": [
+     23.7,
+     -0.01,
+     29.7,
+     4.94
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "Qwiic J8 (JST SH 4-pin)",
+    "edge": "front",
+    "offset": 36.4,
+    "z_center_above_pcb_top": 1.47,
+    "w": 6.0,
+    "h": 2.95,
+    "overhang": 0.01,
+    "z_range": [
+     -0.01,
+     2.94
+    ],
+    "bbox_xy": [
+     33.4,
+     -0.01,
+     39.4,
+     4.94
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "JST PH J1 V+ (external DC input)",
+    "edge": "back",
+    "offset": 13.4,
+    "z_center_above_pcb_top": 2.8,
+    "w": 7.9,
+    "h": 5.6,
+    "overhang": 0.01,
+    "z_range": [
+     0.0,
+     5.6
+    ],
+    "bbox_xy": [
+     9.45,
+     94.4,
+     17.35,
+     103.01
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "JST PH J3 VBAT (LiPo)",
+    "edge": "back",
+    "offset": 25.4,
+    "z_center_above_pcb_top": 2.8,
+    "w": 7.9,
+    "h": 5.6,
+    "overhang": 0.01,
+    "z_range": [
+     0.0,
+     5.6
+    ],
+    "bbox_xy": [
+     21.45,
+     94.4,
+     29.35,
+     103.01
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "JST PH J2 VSOLAR (solar)",
+    "edge": "back",
+    "offset": 37.4,
+    "z_center_above_pcb_top": 2.8,
+    "w": 7.9,
+    "h": 5.6,
+    "overhang": 0.01,
+    "z_range": [
+     0.0,
+     5.6
+    ],
+    "bbox_xy": [
+     33.45,
+     94.4,
+     41.35,
+     103.01
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "Cygnet USB-C (MCU USB)",
+    "edge": "right",
+    "offset": 20.42,
+    "z_center_above_pcb_top": 10.39,
+    "w": 8.94,
+    "h": 4.16,
+    "overhang": 0.72,
+    "z_range": [
+     8.31,
+     12.47
+    ],
+    "bbox_xy": [
+     44.17,
+     15.95,
+     51.52,
+     24.89
+    ],
+    "src": "Cygnet KiCad v1.2 mapped onto the F frame; heights from the same part numbers in other Blues STEPs"
+   }
+  ],
+  "notes": "Stack estimate, weaker than the Swan stack: no Cygnet STEP exists. Assumes the same Feather male-header plastic as the Swan (2.34) and Cygnet PCB 1.72 (KiCad), so the Cygnet top is 9.15 above the F top. Tallest Cygnet part taken as 6.13 (FTSH-107-01-L-DV-K, same part measured in the Notecarrier CX STEP) -> 15.28. USB-C faces the F RIGHT edge at y about 20.4. Cygnet header holes sit at y 1.71 and 21.32 (KiCad), not exactly the Feather 1.27 / 21.59; mapping error up to about 0.4.",
+  "source": "https://dev.blues.io/datasheets/notecarrier-datasheet/notecarrier-f-v1-5/ ; https://github.com/blues/note-hardware/blob/master/Notecarrier-F/v1.5/2201-139_Dimensions.PDF ; https://github.com/blues/note-hardware/blob/master/Notecarrier-F/v1.5/KiCad_format/Notecarrier-F.kicad_pcb ; https://github.com/blues/note-hardware/blob/master/Notecarrier-F/v1.5/Notecarier-F.step ; https://github.com/blues/note-hardware/blob/master/Cygnet/v1.2/KiCad_format/Cygnet.kicad_pcb",
+  "confidence": "estimated",
+  "feather_holes": [
+   {
+    "x": 2.54,
+    "y": 11.11,
+    "d": 2.54
+   },
+   {
+    "x": 48.26,
+    "y": 11.11,
+    "d": 2.54
+   },
+   {
+    "x": 2.54,
+    "y": 28.96,
+    "d": 2.54
+   },
+   {
+    "x": 48.26,
+    "y": 28.96,
+    "d": 2.54
+   }
+  ],
+  "other_features": [
+   {
+    "name": "Notecard reset button SW2 (EVP-BB2A9B000, top)",
+    "access": "top",
+    "x": 10.5,
+    "y": 36.9,
+    "w": 2.64,
+    "d": 0.75,
+    "h": 0.54,
+    "z_range": [
+     -0.03,
+     0.51
+    ],
+    "bbox_xy": [
+     9.18,
+     36.52,
+     11.82,
+     37.27
+    ],
+    "src": "KiCad Notecarrier-F/v1.5/KiCad_format/Notecarrier-F.kicad_pcb",
+    "note": "x/y from KiCad pads; height from the same part in the NOTE-WBGLWT STEP"
+   },
+   {
+    "name": "GPS active/passive slide switch SW1 (CJS-1200TA, bottom)",
+    "access": "bottom",
+    "x": 36.0,
+    "y": 50.7,
+    "w": 5.4,
+    "d": 2.8,
+    "h": 2.5,
+    "z_range": [
+     -4.11,
+     -1.61
+    ],
+    "bbox_xy": [
+     33.3,
+     49.3,
+     38.7,
+     52.1
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step",
+    "note": "actuator direction not checked"
+   },
+   {
+    "name": "ATTN / F_EN enable slide switch SW3 (CJS-1200TA, bottom)",
+    "access": "bottom",
+    "x": 26.6,
+    "y": 50.7,
+    "w": 5.4,
+    "d": 2.8,
+    "h": 2.5,
+    "z_range": [
+     -4.11,
+     -1.61
+    ],
+    "bbox_xy": [
+     23.9,
+     49.3,
+     29.3,
+     52.1
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step",
+    "note": "actuator direction not checked"
+   },
+   {
+    "name": "Nano-SIM socket J5 (SF72S006, bottom)",
+    "access": "bottom",
+    "x": 42.2,
+    "y": 19.98,
+    "w": 13.1,
+    "d": 11.17,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     35.65,
+     14.4,
+     48.75,
+     25.57
+    ],
+    "src": "KiCad Notecarrier-F/v1.5/KiCad_format/Notecarrier-F.kicad_pcb",
+    "note": "KiCad pad extent only; not modelled in the STEP; card insertion direction not checked"
+   },
+   {
+    "name": "Notecard M.2 slot J6 (MDT420E01001)",
+    "access": "top",
+    "x": 25.4,
+    "y": 40.02,
+    "w": 21.9,
+    "d": 8.7,
+    "h": 4.78,
+    "z_range": [
+     -0.6,
+     4.18
+    ],
+    "bbox_xy": [
+     14.45,
+     35.67,
+     36.35,
+     44.37
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "Feather socket 16-pin (CES-116)",
+    "access": "top",
+    "x": 25.4,
+    "y": 30.56,
+    "w": 40.64,
+    "d": 3.04,
+    "h": 8.33,
+    "z_range": [
+     -3.24,
+     5.09
+    ],
+    "bbox_xy": [
+     5.08,
+     29.04,
+     45.72,
+     32.08
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "Feather socket 12-pin (CES-112)",
+    "access": "top",
+    "x": 20.32,
+    "y": 10.24,
+    "w": 30.48,
+    "d": 3.04,
+    "h": 8.33,
+    "z_range": [
+     -3.24,
+     5.09
+    ],
+    "bbox_xy": [
+     5.08,
+     8.72,
+     35.56,
+     11.76
+    ],
+    "src": "STEP Notecarrier-F/v1.5/Notecarier-F.step"
+   },
+   {
+    "name": "Cygnet JST PH battery (plug enters toward the F front edge)",
+    "access": "inside",
+    "x": 39.67,
+    "y": 12.61,
+    "w": 7.9,
+    "d": 6.85,
+    "h": 5.6,
+    "z_range": [
+     9.15,
+     14.75
+    ],
+    "bbox_xy": [
+     35.72,
+     9.18,
+     43.62,
+     16.03
+    ],
+    "src": "Cygnet KiCad v1.2 mapped onto the F frame; heights from the same part numbers in other Blues STEPs"
+   },
+   {
+    "name": "Cygnet Qwiic (BM04B vertical)",
+    "access": "top",
+    "x": 13.22,
+    "y": 14.19,
+    "w": 6.0,
+    "d": 2.9,
+    "h": 4.3,
+    "z_range": [
+     9.15,
+     13.45
+    ],
+    "bbox_xy": [
+     10.22,
+     12.74,
+     16.22,
+     15.64
+    ],
+    "src": "Cygnet KiCad v1.2 mapped onto the F frame; heights from the same part numbers in other Blues STEPs"
+   },
+   {
+    "name": "Cygnet SWD header (FTSH-107-01-L-DV-K)",
+    "access": "top",
+    "x": 5.81,
+    "y": 20.34,
+    "w": 5.21,
+    "d": 9.01,
+    "h": 6.12,
+    "z_range": [
+     9.16,
+     15.28
+    ],
+    "bbox_xy": [
+     3.21,
+     15.83,
+     8.42,
+     24.84
+    ],
+    "src": "Cygnet KiCad v1.2 mapped onto the F frame; heights from the same part numbers in other Blues STEPs"
+   },
+   {
+    "name": "Cygnet USER_BTN SW3",
+    "access": "top",
+    "x": 47.75,
+    "y": 27.45,
+    "w": 4.2,
+    "d": 2.15,
+    "h": 2.5,
+    "z_range": [
+     9.15,
+     11.65
+    ],
+    "bbox_xy": [
+     45.65,
+     26.37,
+     49.85,
+     28.52
+    ],
+    "src": "Cygnet KiCad v1.2 mapped onto the F frame; heights from the same part numbers in other Blues STEPs"
+   },
+   {
+    "name": "Cygnet NRST SW2",
+    "access": "top",
+    "x": 3.47,
+    "y": 12.36,
+    "w": 4.49,
+    "d": 4.48,
+    "h": 2.5,
+    "z_range": [
+     9.15,
+     11.65
+    ],
+    "bbox_xy": [
+     1.23,
+     10.12,
+     5.72,
+     14.6
+    ],
+    "src": "Cygnet KiCad v1.2 mapped onto the F frame; heights from the same part numbers in other Blues STEPs"
+   },
+   {
+    "name": "Cygnet BOOT0 SW1",
+    "access": "top",
+    "x": 3.37,
+    "y": 28.49,
+    "w": 4.49,
+    "d": 4.49,
+    "h": 2.5,
+    "z_range": [
+     9.15,
+     11.65
+    ],
+    "bbox_xy": [
+     1.12,
+     26.25,
+     5.61,
+     30.74
+    ],
+    "src": "Cygnet KiCad v1.2 mapped onto the F frame; heights from the same part numbers in other Blues STEPs"
+   },
+   {
+    "name": "Cygnet LED LD1 (red, LED_BUILTIN)",
+    "access": "top",
+    "x": 41.09,
+    "y": 20.42,
+    "w": 1.1,
+    "d": null,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     40.54,
+     20.42,
+     41.64,
+     20.42
+    ],
+    "src": "Cygnet KiCad v1.2 mapped onto the F frame; heights from the same part numbers in other Blues STEPs",
+    "note": "x/y from KiCad pads; height not known"
+   },
+   {
+    "name": "Cygnet LED LD2 (yellow, charge)",
+    "access": "top",
+    "x": 31.37,
+    "y": 13.49,
+    "w": 1.1,
+    "d": null,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     30.82,
+     13.49,
+     31.92,
+     13.49
+    ],
+    "src": "Cygnet KiCad v1.2 mapped onto the F frame; heights from the same part numbers in other Blues STEPs",
+    "note": "x/y from KiCad pads; height not known"
+   }
+  ]
+ },
+ "notecarrier-x-v1.2": {
+  "name": "Notecarrier X v1.2",
+  "pcb": [
+   66.115,
+   38.1,
+   1.69
+  ],
+  "holes": [
+   {
+    "x": 3.81,
+    "y": 3.81,
+    "d": 3.3
+   },
+   {
+    "x": 62.305,
+    "y": 3.81,
+    "d": 3.3
+   },
+   {
+    "x": 3.81,
+    "y": 34.29,
+    "d": 3.3
+   },
+   {
+    "x": 62.305,
+    "y": 34.29,
+    "d": 3.3
+   }
+  ],
+  "max_component_height_top": 5.92,
+  "max_component_height_bottom": 2.11,
+  "notecard_seat": {
+   "m2_center": [
+    14.65,
+    19.05
+   ],
+   "standoff": [
+    49.381,
+    19.05
+   ],
+   "card_axis": "+x",
+   "card_bottom_z": 2.61,
+   "card_footprint_30x42": [
+    14.15,
+    4.05,
+    56.15,
+    34.05
+   ],
+   "standoff_hole_d": 3.7
+  },
+  "connectors": [
+   {
+    "name": "USB-C (power + Notecard serial)",
+    "edge": "left",
+    "offset": 12.55,
+    "z_center_above_pcb_top": 1.24,
+    "w": 8.94,
+    "h": 4.16,
+    "overhang": -0.02,
+    "z_range": [
+     -0.84,
+     3.32
+    ],
+    "bbox_xy": [
+     0.02,
+     8.08,
+     7.62,
+     17.02
+    ],
+    "src": "STEP Notecarrier-X/v1.2/Notecarrier-X.step + KiCad"
+   },
+   {
+    "name": "Qwiic J1 (JST SH 4-pin)",
+    "edge": "left",
+    "offset": 26.54,
+    "z_center_above_pcb_top": 1.47,
+    "w": 6.0,
+    "h": 2.95,
+    "overhang": -0.24,
+    "z_range": [
+     -0.01,
+     2.94
+    ],
+    "bbox_xy": [
+     0.24,
+     23.54,
+     5.19,
+     29.54
+    ],
+    "src": "STEP Notecarrier-X/v1.2/Notecarrier-X.step + KiCad"
+   },
+   {
+    "name": "JST PH J2 VBAT (LiPo)",
+    "edge": "right",
+    "offset": 26.09,
+    "z_center_above_pcb_top": 2.8,
+    "w": 7.9,
+    "h": 5.6,
+    "overhang": -0.36,
+    "z_range": [
+     0.0,
+     5.6
+    ],
+    "bbox_xy": [
+     57.16,
+     22.14,
+     65.75,
+     30.04
+    ],
+    "src": "STEP Notecarrier-X/v1.2/Notecarrier-X.step + KiCad"
+   },
+   {
+    "name": "ESLOV P3 (JST SH 5-pin)",
+    "edge": "right",
+    "offset": 12.1,
+    "z_center_above_pcb_top": 1.5,
+    "w": 7.0,
+    "h": 2.9,
+    "overhang": -0.57,
+    "z_range": [
+     0.05,
+     2.95
+    ],
+    "bbox_xy": [
+     61.29,
+     8.6,
+     65.54,
+     15.6
+    ],
+    "src": "STEP Notecarrier-X/v1.2/Notecarrier-X.step + KiCad"
+   }
+  ],
+  "notes": "Datasheet: 'PCB Dimensions: 66mm x 38mm', 'Center of Mounting Holes: 62mm x 34mm (measured from the edge of the PCB to the center of the furthest mounting hole)'. Exact KiCad holes 3.3 at x 3.81/62.305, y 3.81/34.29 (symmetric 3.81 inset confirmed by KiCad). STEP frame = KiCad frame. The STEP includes a seated Notecard (card PCB z 2.61-3.57, parts to 5.87), 4 x M3 thread-forming screws in the corner holes (z -8.28 to 2.42) and 2.54 mm male headers fitted pointing DOWN (pins to about 8.5 below the PCB bottom); screws and header pins are excluded from the heights. Notecard u.FL connectors when seated (from the STEP): centres about (49.2,30.7), (53.9,30.7), (49.2,24.7), (49.0,12.0), top z 4.83. Carrier alone: 5.60 (JST PH). Bottom 2.11 = Coilcraft XFL4020 inductor. Header rows P1 (y 2.54) and P2 (y 35.55), x 10.14-48.25. A u.FL flexible antenna ships with it and plugs into the Notecard.",
+  "source": "https://dev.blues.io/datasheets/notecarrier-datasheet/notecarrier-x-v1-2/ ; https://github.com/blues/note-hardware/blob/master/Notecarrier-X/v1.2/2200-918_Dimensions.PDF ; https://github.com/blues/note-hardware/blob/master/Notecarrier-X/v1.2/KiCad_format/Notecarrier-X.kicad_pcb ; https://github.com/blues/note-hardware/blob/master/Notecarrier-X/v1.2/Notecarrier-X.step",
+  "confidence": "datasheet",
+  "header_pins_below_bottom": 8.54,
+  "other_features": [
+   {
+    "name": "Nano-SIM socket J4 (SF72S006, bottom side)",
+    "access": "bottom",
+    "x": 7.4,
+    "y": 25.02,
+    "w": 13.1,
+    "d": 11.17,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     0.85,
+     19.43,
+     13.95,
+     30.6
+    ],
+    "src": "STEP Notecarrier-X/v1.2/Notecarrier-X.step + KiCad",
+    "note": "on the PCB bottom; KiCad pad extent only (not in STEP); card insertion direction not checked"
+   },
+   {
+    "name": "Charge LED LD1 (SML-P12WTT86R)",
+    "access": "top",
+    "x": 60.4,
+    "y": 19.95,
+    "w": null,
+    "d": 1.0,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     60.4,
+     19.45,
+     60.4,
+     20.45
+    ],
+    "src": "STEP Notecarrier-X/v1.2/Notecarrier-X.step + KiCad",
+    "note": "KiCad pad centres; cathode net AUX_NCHARGING; height not known"
+   },
+   {
+    "name": "Notecard M.2 slot (MDT420E01001)",
+    "access": "top",
+    "x": 14.67,
+    "y": 19.05,
+    "w": 8.7,
+    "d": 21.9,
+    "h": 4.78,
+    "z_range": [
+     -0.6,
+     4.18
+    ],
+    "bbox_xy": [
+     10.32,
+     8.1,
+     19.02,
+     30.0
+    ],
+    "src": "STEP Notecarrier-X/v1.2/Notecarrier-X.step + KiCad"
+   }
+  ]
+ },
+ "notecarrier-xm-v1.2": {
+  "name": "Notecarrier XM v1.2",
+  "pcb": [
+   57.115,
+   38.1,
+   1.69
+  ],
+  "holes": [
+   {
+    "x": 3.81,
+    "y": 3.81,
+    "d": 3.3
+   },
+   {
+    "x": 53.305,
+    "y": 3.81,
+    "d": 3.3
+   },
+   {
+    "x": 3.81,
+    "y": 34.29,
+    "d": 3.3
+   },
+   {
+    "x": 53.305,
+    "y": 34.29,
+    "d": 3.3
+   }
+  ],
+  "max_component_height_top": 5.92,
+  "max_component_height_bottom": 0.0,
+  "notecard_seat": {
+   "m2_center": [
+    14.65,
+    19.05
+   ],
+   "standoff": [
+    49.381,
+    19.05
+   ],
+   "card_axis": "+x",
+   "card_bottom_z": 2.61,
+   "card_footprint_30x42": [
+    14.15,
+    4.05,
+    56.15,
+    34.05
+   ],
+   "standoff_hole_d": 3.7
+  },
+  "connectors": [
+   {
+    "name": "USB-C (power + Notecard serial)",
+    "edge": "left",
+    "offset": 12.55,
+    "z_center_above_pcb_top": 1.24,
+    "w": 8.94,
+    "h": 4.16,
+    "overhang": -0.02,
+    "z_range": [
+     -0.84,
+     3.32
+    ],
+    "bbox_xy": [
+     0.02,
+     8.08,
+     7.62,
+     17.02
+    ],
+    "src": "STEP Notecarrier-XM/v1.2/Notecarrier-XM.step + KiCad"
+   }
+  ],
+  "notes": "Datasheet: 'PCB Dimensions: 57mm x 38mm', 'Center of Mounting Holes: 53mm x 34mm (measured from the edge ... furthest mounting hole)'. KiCad holes 3.3 at x 3.81/53.305, y 3.81/34.29. STEP frame = KiCad frame. The STEP includes a seated Notecard (card PCB z 2.61-3.57, parts to 5.87), 4 x M3 thread-forming screws in the corner holes (z -8.28 to 2.42) and 2.54 mm male headers fitted pointing DOWN (pins to about 8.5 below the PCB bottom); screws and header pins are excluded from the heights. Notecard u.FL connectors when seated (from the STEP): centres about (49.2,30.7), (53.9,30.7), (49.2,24.7), (49.0,12.0), top z 4.83. Only opening needed: USB-C. No SIM slot, JST, Qwiic, ESLOV, LEDs or buttons (datasheet). Castellated header rows at y 0 and 38.1 edges. The seated card (x 14.15-56.15, y 4.05-34.05, bottom 2.61 above the PCB) covers part of the two right corner holes (x 53.305 +/- 1.65): a screw head or standoff there must stay below 2.61. Nothing on the bottom except the optional headers.",
+  "source": "https://dev.blues.io/datasheets/notecarrier-datasheet/notecarrier-xm-v1-2/ ; https://github.com/blues/note-hardware/blob/master/Notecarrier-XM/v1.2/2200-917_Dimensions.PDF ; https://github.com/blues/note-hardware/blob/master/Notecarrier-XM/v1.2/KiCad_format/Notecarrier-XM.kicad_pcb ; https://github.com/blues/note-hardware/blob/master/Notecarrier-XM/v1.2/Notecarrier-XM.step",
+  "confidence": "datasheet",
+  "header_pins_below_bottom": 8.6,
+  "other_features": [
+   {
+    "name": "Notecard M.2 slot (MDT420E01001)",
+    "access": "top",
+    "x": 14.67,
+    "y": 19.05,
+    "w": 8.7,
+    "d": 21.9,
+    "h": 4.78,
+    "z_range": [
+     -0.6,
+     4.18
+    ],
+    "bbox_xy": [
+     10.32,
+     8.1,
+     19.02,
+     30.0
+    ],
+    "src": "STEP Notecarrier-XM/v1.2/Notecarrier-XM.step + KiCad"
+   }
+  ]
+ },
+ "notecarrier-xp-v3.1": {
+  "name": "Notecarrier XP v3.1",
+  "pcb": [
+   65.115,
+   38.1,
+   1.69
+  ],
+  "holes": [
+   {
+    "x": 3.81,
+    "y": 3.81,
+    "d": 3.3
+   },
+   {
+    "x": 61.305,
+    "y": 3.81,
+    "d": 3.3
+   },
+   {
+    "x": 3.81,
+    "y": 34.29,
+    "d": 3.3
+   },
+   {
+    "x": 61.305,
+    "y": 34.29,
+    "d": 3.3
+   }
+  ],
+  "max_component_height_top": 5.83,
+  "max_component_height_bottom": 2.11,
+  "notecard_seat": {
+   "m2_center": [
+    14.65,
+    19.05
+   ],
+   "standoff": [
+    49.381,
+    19.05
+   ],
+   "card_axis": "+x",
+   "card_bottom_z": 2.52,
+   "card_footprint_30x42": [
+    14.15,
+    4.05,
+    56.15,
+    34.05
+   ],
+   "standoff_hole_d": 3.7
+  },
+  "connectors": [
+   {
+    "name": "USB-C (power + Notecard serial)",
+    "edge": "left",
+    "offset": 12.55,
+    "z_center_above_pcb_top": 1.24,
+    "w": 8.94,
+    "h": 4.16,
+    "overhang": -0.02,
+    "z_range": [
+     -0.84,
+     3.32
+    ],
+    "bbox_xy": [
+     0.02,
+     8.08,
+     7.62,
+     17.02
+    ],
+    "src": "STEP Notecarrier-XP/v3.1/Notecarrier-XP.step"
+   }
+  ],
+  "notes": "Datasheet: 'PCB Dimensions: 65mm x 38mm', 'Center of Mounting Holes: 61mm x 34mm (measured from the edge ... furthest mounting hole)'. Holes from the STEP: 3.3 at x 3.81/61.305, y 3.81/34.29; Notecard standoff 3.7 at (49.381,19.05). No KiCad file for XP. In this STEP the seated card sits 0.09 lower (PCB z 2.52-3.48, parts to 5.78). The STEP also holds a stray module below the board (z -5 to -9.5, x up to 78); ignore it. The datasheet lists a Nano-SIM slot, but its position is not in the STEP: null. Datasheet also lists only USB-C as a connector; no JST/Qwiic. Bottom 2.11 = XFL4020 inductor.",
+  "source": "https://dev.blues.io/datasheets/notecarrier-datasheet/notecarrier-xp-v3-1/ ; https://github.com/blues/note-hardware/blob/master/Notecarrier-XP/v3.1/2200-925_Dimensions.PDF ; https://github.com/blues/note-hardware/blob/master/Notecarrier-XP/v3.1/Notecarrier-XP.step",
+  "confidence": "datasheet",
+  "header_pins_above_top": 8.54,
+  "other_features": [
+   {
+    "name": "Notecard M.2 slot (MDT420E01001)",
+    "access": "top",
+    "x": 14.67,
+    "y": 19.05,
+    "w": 8.7,
+    "d": 21.9,
+    "h": 4.78,
+    "z_range": [
+     -0.6,
+     4.18
+    ],
+    "bbox_xy": [
+     10.32,
+     8.1,
+     19.02,
+     30.0
+    ],
+    "src": "STEP Notecarrier-XP/v3.1/Notecarrier-XP.step"
+   },
+   {
+    "name": "Nano-SIM slot (required primary SIM)",
+    "access": null,
+    "x": null,
+    "y": null,
+    "w": null,
+    "d": null,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": null,
+    "src": "datasheet",
+    "note": "listed on the datasheet; position not in the STEP and no KiCad file"
+   }
+  ]
+ },
+ "notecarrier-xs-v1.2": {
+  "name": "Notecarrier XS v1.2 (Notecard + Starnote slots)",
+  "pcb": [
+   66.115,
+   71.45,
+   1.69
+  ],
+  "holes": [
+   {
+    "x": 3.81,
+    "y": 3.81,
+    "d": 3.3
+   },
+   {
+    "x": 62.305,
+    "y": 3.81,
+    "d": 3.3
+   },
+   {
+    "x": 3.81,
+    "y": 34.29,
+    "d": 3.3
+   },
+   {
+    "x": 62.305,
+    "y": 34.29,
+    "d": 3.3
+   },
+   {
+    "x": 3.81,
+    "y": 67.64,
+    "d": 3.3
+   },
+   {
+    "x": 62.305,
+    "y": 67.64,
+    "d": 3.3
+   }
+  ],
+  "max_component_height_top": 6.53,
+  "max_component_height_bottom": 2.11,
+  "notecard_seat": {
+   "m2_center": [
+    14.65,
+    19.05
+   ],
+   "standoff": [
+    49.381,
+    19.05
+   ],
+   "card_axis": "+x",
+   "card_bottom_z": 2.61,
+   "card_footprint_30x42": [
+    14.15,
+    4.05,
+    56.15,
+    34.05
+   ],
+   "standoff_hole_d": 3.7
+  },
+  "starnote_seat": {
+   "m2_center": [
+    5.15,
+    52.05
+   ],
+   "standoff": [
+    46.65,
+    52.05
+   ],
+   "card_axis": "+x",
+   "standoff_hole_d": 3.7
+  },
+  "connectors": [
+   {
+    "name": "USB-C (power + Notecard serial)",
+    "edge": "left",
+    "offset": 12.55,
+    "z_center_above_pcb_top": 1.24,
+    "w": 8.94,
+    "h": 4.16,
+    "overhang": -0.02,
+    "z_range": [
+     -0.84,
+     3.32
+    ],
+    "bbox_xy": [
+     0.02,
+     8.08,
+     7.62,
+     17.02
+    ],
+    "src": "STEP Notecarrier-XS/v1.2/Notecarrier-XS.step + KiCad"
+   },
+   {
+    "name": "Qwiic J2 (JST SH 4-pin)",
+    "edge": "left",
+    "offset": 26.54,
+    "z_center_above_pcb_top": 1.47,
+    "w": 6.0,
+    "h": 2.95,
+    "overhang": -0.24,
+    "z_range": [
+     -0.01,
+     2.94
+    ],
+    "bbox_xy": [
+     0.24,
+     23.54,
+     5.19,
+     29.54
+    ],
+    "src": "STEP Notecarrier-XS/v1.2/Notecarrier-XS.step + KiCad"
+   },
+   {
+    "name": "JST PH J3 VBAT (LiPo)",
+    "edge": "right",
+    "offset": 26.09,
+    "z_center_above_pcb_top": 2.8,
+    "w": 7.9,
+    "h": 5.6,
+    "overhang": -0.36,
+    "z_range": [
+     0.0,
+     5.6
+    ],
+    "bbox_xy": [
+     57.16,
+     22.14,
+     65.75,
+     30.04
+    ],
+    "src": "STEP Notecarrier-XS/v1.2/Notecarrier-XS.step + KiCad"
+   },
+   {
+    "name": "ESLOV P3 (JST SH 5-pin)",
+    "edge": "right",
+    "offset": 12.1,
+    "z_center_above_pcb_top": 1.5,
+    "w": 7.0,
+    "h": 2.9,
+    "overhang": -0.57,
+    "z_range": [
+     0.05,
+     2.95
+    ],
+    "bbox_xy": [
+     61.29,
+     8.6,
+     65.54,
+     15.6
+    ],
+    "src": "STEP Notecarrier-XS/v1.2/Notecarrier-XS.step + KiCad"
+   }
+  ],
+  "notes": "Datasheet: 'PCB Dimensions: 71.5mm x 66mm', 'Center of Mounting Holes: 67.5mm x 62mm (corners) and 34mm x 62mm (middle)'. KiCad: 6 holes 3.3 at x 3.81/62.305, y 3.81/34.29/67.64. The lower 38.1 mm is the Notecarrier X layout (same USB-C, Qwiic, JST PH, ESLOV, SIM positions). STEP frame = KiCad frame. The STEP includes a seated Notecard (card PCB z 2.61-3.57, parts to 5.87), 4 x M3 thread-forming screws in the corner holes (z -8.28 to 2.42) and 2.54 mm male headers fitted pointing DOWN (pins to about 8.5 below the PCB bottom); screws and header pins are excluded from the heights. Notecard u.FL connectors when seated (from the STEP): centres about (49.2,30.7), (53.9,30.7), (49.2,24.7), (49.0,12.0), top z 4.83. Top height 6.53 = 6-pin JST on a seated Starnote for Skylo (STEP); Starnote antenna/GPS parts reach 5.98-6.07.",
+  "source": "https://dev.blues.io/datasheets/notecarrier-datasheet/notecarrier-xs-v1-2/ ; https://github.com/blues/note-hardware/blob/master/Notecarrier-XS/v1.2/2200-914_Dimensions.PDF ; https://github.com/blues/note-hardware/blob/master/Notecarrier-XS/v1.2/KiCad_format/Notecarrier-XS.kicad_pcb ; https://github.com/blues/note-hardware/blob/master/Notecarrier-XS/v1.2/Notecarrier-XS.step",
+  "confidence": "datasheet",
+  "header_pins_below_bottom": 8.54,
+  "other_features": [
+   {
+    "name": "Nano-SIM socket J5 (SF72S006, bottom side)",
+    "access": "bottom",
+    "x": 7.4,
+    "y": 25.02,
+    "w": 13.1,
+    "d": 11.17,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     0.85,
+     19.43,
+     13.95,
+     30.6
+    ],
+    "src": "STEP Notecarrier-XS/v1.2/Notecarrier-XS.step + KiCad",
+    "note": "on the PCB bottom; KiCad pad extent only (not in STEP); card insertion direction not checked"
+   },
+   {
+    "name": "Charge LED LD1 (SML-P12WTT86R)",
+    "access": "top",
+    "x": 60.4,
+    "y": 19.95,
+    "w": null,
+    "d": 1.0,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     60.4,
+     19.45,
+     60.4,
+     20.45
+    ],
+    "src": "STEP Notecarrier-XS/v1.2/Notecarrier-XS.step + KiCad",
+    "note": "KiCad pad centres; cathode net AUX_NCHARGING; height not known"
+   },
+   {
+    "name": "Notecard M.2 slot (MDT420E01001)",
+    "access": "top",
+    "x": 14.67,
+    "y": 19.05,
+    "w": 8.7,
+    "d": 21.9,
+    "h": 4.78,
+    "z_range": [
+     -0.6,
+     4.18
+    ],
+    "bbox_xy": [
+     10.32,
+     8.1,
+     19.02,
+     30.0
+    ],
+    "src": "STEP Notecarrier-XS/v1.2/Notecarrier-XS.step + KiCad"
+   },
+   {
+    "name": "Starnote M.2 slot J6 (MDT420E01001)",
+    "access": "top",
+    "x": 5.17,
+    "y": 52.05,
+    "w": 8.7,
+    "d": 21.9,
+    "h": 4.78,
+    "z_range": [
+     -0.6,
+     4.18
+    ],
+    "bbox_xy": [
+     0.82,
+     41.1,
+     9.52,
+     63.0
+    ],
+    "src": "STEP Notecarrier-XS/v1.2/Notecarrier-XS.step + KiCad"
+   },
+   {
+    "name": "Starnote reset button SW1 (EVP-BB2A9B000)",
+    "access": "top",
+    "x": 14.0,
+    "y": 69.0,
+    "w": 2.64,
+    "d": 0.76,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     12.68,
+     68.62,
+     15.32,
+     69.38
+    ],
+    "src": "KiCad",
+    "note": "KiCad pad extent; height not known"
+   }
+  ]
+ },
+ "notecarrier-xi-v1.4": {
+  "name": "Notecarrier XI v1.4 (Notecard + Starnote for Iridium)",
+  "pcb": [
+   74.115,
+   95.45,
+   1.576
+  ],
+  "holes": [
+   {
+    "x": 3.81,
+    "y": 3.81,
+    "d": 3.3
+   },
+   {
+    "x": 70.305,
+    "y": 3.81,
+    "d": 3.3
+   },
+   {
+    "x": 3.81,
+    "y": 34.29,
+    "d": 3.3
+   },
+   {
+    "x": 3.81,
+    "y": 91.64,
+    "d": 3.3
+   },
+   {
+    "x": 70.305,
+    "y": 91.64,
+    "d": 3.3
+   }
+  ],
+  "max_component_height_top": 7.17,
+  "max_component_height_bottom": 3.32,
+  "notecard_seat": {
+   "m2_center": [
+    14.65,
+    19.05
+   ],
+   "standoff": [
+    49.381,
+    19.05
+   ],
+   "card_axis": "+x",
+   "card_bottom_z": 2.61,
+   "card_footprint_30x42": [
+    14.15,
+    4.05,
+    56.15,
+    34.05
+   ],
+   "standoff_hole_d": 3.7
+  },
+  "starnote_seat": {
+   "m2_center": [
+    28.15,
+    65.05
+   ],
+   "standoff": [
+    69.65,
+    65.05
+   ],
+   "card_axis": "+x",
+   "standoff_hole_d": 3.7
+  },
+  "connectors": [
+   {
+    "name": "USB-C (power + Notecard serial)",
+    "edge": "left",
+    "offset": 12.55,
+    "z_center_above_pcb_top": 1.24,
+    "w": 8.94,
+    "h": 4.16,
+    "overhang": -0.02,
+    "z_range": [
+     -0.84,
+     3.32
+    ],
+    "bbox_xy": [
+     0.02,
+     8.08,
+     7.62,
+     17.02
+    ],
+    "src": "STEP Notecarrier-XI/v1.4/PCB + 3D + 2D/3D/STEP_3D.zip + KiCad"
+   },
+   {
+    "name": "Qwiic J2 (JST SH 4-pin)",
+    "edge": "left",
+    "offset": 26.54,
+    "z_center_above_pcb_top": 1.47,
+    "w": 6.0,
+    "h": 2.95,
+    "overhang": -0.24,
+    "z_range": [
+     -0.01,
+     2.94
+    ],
+    "bbox_xy": [
+     0.24,
+     23.54,
+     5.19,
+     29.54
+    ],
+    "src": "STEP Notecarrier-XI/v1.4/PCB + 3D + 2D/3D/STEP_3D.zip + KiCad"
+   },
+   {
+    "name": "JST PH J3 VBAT (LiPo)",
+    "edge": "left",
+    "offset": 44.05,
+    "z_center_above_pcb_top": 2.8,
+    "w": 7.9,
+    "h": 5.6,
+    "overhang": -0.41,
+    "z_range": [
+     0.0,
+     5.6
+    ],
+    "bbox_xy": [
+     0.41,
+     40.1,
+     9.01,
+     48.0
+    ],
+    "src": "STEP Notecarrier-XI/v1.4/PCB + 3D + 2D/3D/STEP_3D.zip + KiCad"
+   },
+   {
+    "name": "USB-C P5 Starnote USB (bottom side)",
+    "edge": "back",
+    "offset": 44.5,
+    "z_center_above_pcb_top": -2.82,
+    "w": 8.94,
+    "h": 4.16,
+    "overhang": -0.07,
+    "z_range": [
+     -4.9,
+     -0.74
+    ],
+    "bbox_xy": [
+     40.03,
+     87.78,
+     48.97,
+     95.38
+    ],
+    "src": "STEP Notecarrier-XI/v1.4/PCB + 3D + 2D/3D/STEP_3D.zip + KiCad",
+    "note": "mounted on the PCB bottom; nets USB_S_D_N/D_P = Starnote for Iridium USB"
+   }
+  ],
+  "notes": "Datasheet: 'PCB Dimensions: 74.12mm x 95.45mm', 'Center of Mounting Holes: 70.3mm x 91.6mm (corners)', 'one additional hole 3.8mm from the left edge and 34.3mm from the bottom edge'. KiCad agrees (5 holes, no right-middle hole). Top 7.17 = seated Starnote for Iridium (STEP); excludes pin headers J9 (2x5, to 8.51) and J1 (1x4, to 8.57). Bottom 3.32 = bottom USB-C P5 (excludes the down-facing header pins: see header_pins_below_bottom). Onboard Ignion NN03-310 LTE antenna along the right edge x 69.7-73.4, y 7.7-37.7: keep metal away. Blues recommends nylon Notecard/Starnote screws here.",
+  "source": "https://dev.blues.io/datasheets/notecarrier-datasheet/notecarrier-xi-v1-4/ ; https://github.com/blues/note-hardware/blob/master/Notecarrier-XI/v1.4/KiCad_format/Notecarrier-XI.kicad_pcb ; https://github.com/blues/note-hardware/blob/master/Notecarrier-XI/v1.4/PCB%20%2B%203D%20%2B%202D/3D/STEP_3D.zip",
+  "confidence": "datasheet",
+  "header_pins_below_bottom": 8.54,
+  "header_pins_above_top": 8.57,
+  "other_features": [
+   {
+    "name": "JST PH J8 VSOLAR (top entry, B2B-PH-SM4-TBT)",
+    "access": "top",
+    "x": 24.19,
+    "y": 44.14,
+    "w": 7.0,
+    "d": 7.95,
+    "h": 6.75,
+    "z_range": [
+     0.0,
+     6.75
+    ],
+    "bbox_xy": [
+     20.69,
+     40.17,
+     27.69,
+     48.12
+    ],
+    "src": "STEP Notecarrier-XI/v1.4/PCB + 3D + 2D/3D/STEP_3D.zip + KiCad"
+   },
+   {
+    "name": "Nano-SIM socket J5 (SF72S006, bottom side)",
+    "access": "bottom",
+    "x": 7.4,
+    "y": 25.02,
+    "w": 13.1,
+    "d": 11.17,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     0.85,
+     19.43,
+     13.95,
+     30.6
+    ],
+    "src": "STEP Notecarrier-XI/v1.4/PCB + 3D + 2D/3D/STEP_3D.zip + KiCad",
+    "note": "on the PCB bottom; KiCad pad extent only (not in STEP); card insertion direction not checked"
+   },
+   {
+    "name": "Charge LED LD1",
+    "access": "top",
+    "x": 6.4,
+    "y": 49.55,
+    "w": 1.0,
+    "d": 0.6,
+    "h": 0.2,
+    "z_range": [
+     0.0,
+     0.2
+    ],
+    "bbox_xy": [
+     5.9,
+     49.25,
+     6.9,
+     49.85
+    ],
+    "src": "STEP Notecarrier-XI/v1.4/PCB + 3D + 2D/3D/STEP_3D.zip + KiCad",
+    "note": "net AUX_NCHARGING (KiCad)"
+   },
+   {
+    "name": "Starnote reset SW1 (EVP-BB2A9B000)",
+    "access": "top",
+    "x": 56.84,
+    "y": 92.7,
+    "w": 2.65,
+    "d": 0.75,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     55.52,
+     92.33,
+     58.17,
+     93.08
+    ],
+    "src": "KiCad",
+    "note": "height not known"
+   },
+   {
+    "name": "Starnote boot SW2 (EVP-BB2A9B000)",
+    "access": "top",
+    "x": 60.72,
+    "y": 92.67,
+    "w": 2.65,
+    "d": 0.75,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     59.4,
+     92.3,
+     62.05,
+     93.05
+    ],
+    "src": "KiCad",
+    "note": "height not known"
+   },
+   {
+    "name": "Carrier u.FL J7 (LTE, onboard antenna path)",
+    "access": "top",
+    "x": 59.2,
+    "y": 21.2,
+    "w": 2.6,
+    "d": 2.6,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     57.9,
+     19.9,
+     60.5,
+     22.5
+    ],
+    "src": "KiCad",
+    "note": "height not known"
+   },
+   {
+    "name": "Notecard M.2 slot (MDT420E01001)",
+    "access": "top",
+    "x": 14.67,
+    "y": 19.05,
+    "w": 8.7,
+    "d": 21.9,
+    "h": 4.78,
+    "z_range": [
+     -0.6,
+     4.18
+    ],
+    "bbox_xy": [
+     10.32,
+     8.1,
+     19.02,
+     30.0
+    ],
+    "src": "STEP Notecarrier-XI/v1.4/PCB + 3D + 2D/3D/STEP_3D.zip + KiCad"
+   },
+   {
+    "name": "Starnote M.2 slot J6",
+    "access": "top",
+    "x": 28.2,
+    "y": 65.06,
+    "w": 8.55,
+    "d": 22.0,
+    "h": 4.88,
+    "z_range": [
+     -0.6,
+     4.28
+    ],
+    "bbox_xy": [
+     23.93,
+     54.06,
+     32.48,
+     76.06
+    ],
+    "src": "STEP Notecarrier-XI/v1.4/PCB + 3D + 2D/3D/STEP_3D.zip + KiCad"
+   }
+  ]
+ },
+ "notecarrier-cx-v1.7": {
+  "name": "Notecarrier CX v1.7 (STM32 host + Notecard)",
+  "pcb": [
+   76.2,
+   38.1,
+   1.575
+  ],
+  "holes": [
+   {
+    "x": 3.81,
+    "y": 3.81,
+    "d": 3.3
+   },
+   {
+    "x": 72.39,
+    "y": 3.81,
+    "d": 3.3
+   },
+   {
+    "x": 3.81,
+    "y": 34.29,
+    "d": 3.3
+   },
+   {
+    "x": 72.39,
+    "y": 34.29,
+    "d": 3.3
+   }
+  ],
+  "max_component_height_top": 7.31,
+  "max_component_height_bottom": 0.0,
+  "notecard_seat": {
+   "m2_center": [
+    14.65,
+    19.05
+   ],
+   "standoff": [
+    49.4,
+    19.05
+   ],
+   "card_axis": "+x",
+   "card_bottom_z": 4.0,
+   "card_footprint_30x42": [
+    14.15,
+    4.05,
+    56.15,
+    34.05
+   ],
+   "standoff_hole_d": 3.7
+  },
+  "connectors": [
+   {
+    "name": "USB-C P3 (power + serial to Notecard or STM32)",
+    "edge": "left",
+    "offset": 12.55,
+    "z_center_above_pcb_top": 1.24,
+    "w": 8.94,
+    "h": 4.16,
+    "overhang": -0.02,
+    "z_range": [
+     -0.84,
+     3.32
+    ],
+    "bbox_xy": [
+     0.02,
+     8.08,
+     7.62,
+     17.02
+    ],
+    "src": "STEP Notecarrier-CX/v1.7/ASM/Production/3D.step + KiCad"
+   },
+   {
+    "name": "USB routing slide switch S1 (SSSS820101)",
+    "edge": "left",
+    "offset": 21.33,
+    "z_center_above_pcb_top": 1.3,
+    "w": 6.7,
+    "h": 3.4,
+    "overhang": -1.23,
+    "z_range": [
+     -0.4,
+     3.0
+    ],
+    "bbox_xy": [
+     1.23,
+     17.98,
+     7.12,
+     24.68
+    ],
+    "src": "STEP Notecarrier-CX/v1.7/ASM/Production/3D.step + KiCad",
+    "note": "datasheet calls it a DIP switch: USB serial to Notecard or STM32"
+   },
+   {
+    "name": "JST PH P5 VBAT (LiPo)",
+    "edge": "right",
+    "offset": 26.84,
+    "z_center_above_pcb_top": 2.81,
+    "w": 7.9,
+    "h": 5.6,
+    "overhang": -0.39,
+    "z_range": [
+     0.01,
+     5.61
+    ],
+    "bbox_xy": [
+     67.2,
+     22.89,
+     75.81,
+     30.79
+    ],
+    "src": "STEP Notecarrier-CX/v1.7/ASM/Production/3D.step + KiCad"
+   }
+  ],
+  "notes": "Datasheet: 'PCB Dimensions: 76mm x 38mm', 'Center of Mounting Holes: 72mm x 34mm (measured from the edge ... furthest mounting hole)'. KiCad holes 3.3 at x 3.81/72.39, y 3.81/34.29. Taller Notecard seat than other carriers: MDT580E01002 connector (top 5.83) and a 4 mm standoff 9774040151R (top 4.00). The STEP has no Notecard; card bottom taken as the standoff top 4.00 (estimate), so seated Notecard top about 7.31. Carrier alone: 6.13 (SWD header). Nothing on the bottom; castellated edges. PCB thickness KiCad 1.5752.",
+  "source": "https://dev.blues.io/datasheets/notecarrier-datasheet/notecarrier-cx-v1-7/ ; https://github.com/blues/note-hardware/blob/master/Notecarrier-CX/v1.7/KiCad_format/Notecarrier-CX.kicad_pcb ; https://github.com/blues/note-hardware/blob/master/Notecarrier-CX/v1.7/ASM/Production/3D.step ; https://github.com/blues/note-hardware/blob/master/Notecarrier-CX/v1.7/PDF/Draftsman%20FAB.PDF",
+  "confidence": "datasheet",
+  "other_features": [
+   {
+    "name": "Qwiic J1 (BM04B-SRSS-TB, vertical)",
+    "access": "top",
+    "x": 4.2,
+    "y": 27.75,
+    "w": 6.0,
+    "d": 3.6,
+    "h": 4.32,
+    "z_range": [
+     -0.02,
+     4.3
+    ],
+    "bbox_xy": [
+     1.2,
+     25.95,
+     7.2,
+     29.55
+    ],
+    "src": "STEP Notecarrier-CX/v1.7/ASM/Production/3D.step + KiCad"
+   },
+   {
+    "name": "SWD header J5 (FTSH-107-01-L-DV-K)",
+    "access": "top",
+    "x": 68.0,
+    "y": 13.0,
+    "w": 5.84,
+    "d": 8.9,
+    "h": 6.12,
+    "z_range": [
+     0.01,
+     6.13
+    ],
+    "bbox_xy": [
+     65.08,
+     8.55,
+     70.92,
+     17.45
+    ],
+    "src": "STEP Notecarrier-CX/v1.7/ASM/Production/3D.step + KiCad"
+   },
+   {
+    "name": "RESET button S2 (SKRPABE010)",
+    "access": "top",
+    "x": 65.0,
+    "y": 2.1,
+    "w": 4.6,
+    "d": 3.2,
+    "h": 2.5,
+    "z_range": [
+     0.0,
+     2.5
+    ],
+    "bbox_xy": [
+     62.7,
+     0.5,
+     67.3,
+     3.7
+    ],
+    "src": "STEP Notecarrier-CX/v1.7/ASM/Production/3D.step + KiCad"
+   },
+   {
+    "name": "BOOT button S3 (SKRPADE010)",
+    "access": "top",
+    "x": 65.0,
+    "y": 36.0,
+    "w": 4.6,
+    "d": 3.2,
+    "h": 2.5,
+    "z_range": [
+     0.0,
+     2.5
+    ],
+    "bbox_xy": [
+     62.7,
+     34.4,
+     67.3,
+     37.6
+    ],
+    "src": "STEP Notecarrier-CX/v1.7/ASM/Production/3D.step + KiCad"
+   },
+   {
+    "name": "USER_BTN S4 (SKRPADE010)",
+    "access": "top",
+    "x": 14.4,
+    "y": 32.3,
+    "w": 4.6,
+    "d": 3.2,
+    "h": 2.5,
+    "z_range": [
+     0.0,
+     2.5
+    ],
+    "bbox_xy": [
+     12.1,
+     30.7,
+     16.7,
+     33.9
+    ],
+    "src": "STEP Notecarrier-CX/v1.7/ASM/Production/3D.step + KiCad"
+   },
+   {
+    "name": "Charge LED LD1 (yellow)",
+    "access": "top",
+    "x": 69.3,
+    "y": 20.0,
+    "w": 0.6,
+    "d": 1.0,
+    "h": 0.2,
+    "z_range": [
+     0.0,
+     0.2
+    ],
+    "bbox_xy": [
+     69.0,
+     19.5,
+     69.6,
+     20.5
+    ],
+    "src": "STEP Notecarrier-CX/v1.7/ASM/Production/3D.step + KiCad",
+    "note": "net AUX_NCHARGING (KiCad)"
+   },
+   {
+    "name": "LED_BUILTIN LD2 (red)",
+    "access": "top",
+    "x": 64.6,
+    "y": 27.4,
+    "w": 1.0,
+    "d": 0.6,
+    "h": 0.2,
+    "z_range": [
+     0.0,
+     0.2
+    ],
+    "bbox_xy": [
+     64.1,
+     27.1,
+     65.1,
+     27.7
+    ],
+    "src": "STEP Notecarrier-CX/v1.7/ASM/Production/3D.step + KiCad"
+   },
+   {
+    "name": "Nano-SIM socket J4 (SF72S006, TOP side)",
+    "access": "top",
+    "x": 55.99,
+    "y": 30.65,
+    "w": 11.18,
+    "d": 13.1,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     50.4,
+     24.1,
+     61.58,
+     37.2
+    ],
+    "src": "KiCad",
+    "note": "KiCad pad extent only; not in the STEP; insertion direction not checked"
+   },
+   {
+    "name": "Notecard M.2 slot J3 (MDT580E01002, 5.8 mm tall)",
+    "access": "top",
+    "x": 14.78,
+    "y": 19.05,
+    "w": 8.55,
+    "d": 22.0,
+    "h": 6.43,
+    "z_range": [
+     -0.6,
+     5.83
+    ],
+    "bbox_xy": [
+     10.5,
+     8.05,
+     19.05,
+     30.05
+    ],
+    "src": "STEP Notecarrier-CX/v1.7/ASM/Production/3D.step + KiCad"
+   }
+  ],
+  "step_transform_default": {
+   "translate": [
+    0.0,
+    0.0
+   ],
+   "pcb_bottom_z": -1.576
+  }
+ },
+ "notecarrier-a-v2.3": {
+  "name": "Notecarrier A v2.3 (onboard antennas)",
+  "pcb": [
+   75.0,
+   68.0,
+   1.58
+  ],
+  "holes": [
+   {
+    "x": 4.5,
+    "y": 4.5,
+    "d": 3.3
+   },
+   {
+    "x": 70.5,
+    "y": 4.5,
+    "d": 3.3
+   },
+   {
+    "x": 4.5,
+    "y": 63.5,
+    "d": 3.3
+   },
+   {
+    "x": 70.5,
+    "y": 63.5,
+    "d": 3.3
+   }
+  ],
+  "max_component_height_top": 8.63,
+  "max_component_height_bottom": 1.71,
+  "notecard_seat": {
+   "m2_center": [
+    43.05,
+    14.23
+   ],
+   "standoff": [
+    43.052,
+    48.975
+   ],
+   "card_axis": "+y",
+   "card_bottom_z": 2.61,
+   "card_footprint_30x42": [
+    28.05,
+    13.73,
+    58.05,
+    55.73
+   ],
+   "standoff_hole_d": 3.7
+  },
+  "connectors": [
+   {
+    "name": "USB-C J11 (power + Notecard serial)",
+    "edge": "left",
+    "offset": 13.76,
+    "z_center_above_pcb_top": 1.2,
+    "w": 8.94,
+    "h": 4.16,
+    "overhang": 0.0,
+    "z_range": [
+     -0.88,
+     3.28
+    ],
+    "bbox_xy": [
+     0.0,
+     9.29,
+     7.6,
+     18.23
+    ],
+    "src": "STEP Notecarrier-A/v2.3/3D/20210324_notecarrier-m2-al_v20.stp"
+   }
+  ],
+  "notes": "Datasheet: 'PCB Dimensions: 68mm x 75mm', 'Center of Mounting Holes: 64mm x 71mm (measured from the edge ... furthest mounting hole)'. Holes confirmed by the fab drill file (GERBER/GBR_20210324_notecarrier-m2-al_v20.zip, .drl): four 3.3 non-plated holes 4.5 from each edge, and the 3.7 standoff hole at (43.052, 48.975). The FAE STEP (outline 75 x 68 x 1.54) does not show the corner holes. Connector placements come from the KiCad port (marked incomplete; it agrees with the drill file). Top 8.63 = three top-entry JST PH on the right edge (FAE model; may include plugs). Seated Notecard about 5.92. Onboard antennas: LTE NN03-310 along the back edge (x 9-39, y 64-67) and GPS NN03-320 at the left edge (x 0.5-7.5, y 38-41). Keep metal and screws away from both. A short u.FL cable runs from J8 (GPS antenna) to the Notecard GPS u.FL. Bottom 1.71 = tails of the soldered header sockets J9/J10.",
+  "source": "https://dev.blues.io/datasheets/notecarrier-datasheet/notecarrier-a-v2-3/ ; https://github.com/blues/note-hardware/blob/master/Notecarrier-A/v2.3/DOC/PCB_2021-0324_NOTECARRIER-M2-AL_V20.pdf ; https://github.com/blues/note-hardware/blob/master/Notecarrier-A/v2.3/3D/20210324_notecarrier-m2-al_v20.stp ; https://github.com/blues/note-hardware/blob/master/Notecarrier-A/v2.3/KiCad_format/Notecarrier-A.kicad_pcb ; https://github.com/blues/note-hardware/blob/master/Notecarrier-A/v2.3/GERBER/GBR_20210324_notecarrier-m2-al_v20.zip",
+  "confidence": "datasheet",
+  "other_features": [
+   {
+    "name": "JST PH J3 VSOLAR (top entry B2B-PH-SM4-TBT)",
+    "access": "top",
+    "x": 70.78,
+    "y": 13.38,
+    "w": 7.0,
+    "d": 7.95,
+    "h": 8.63,
+    "z_range": [
+     0.0,
+     8.63
+    ],
+    "bbox_xy": [
+     67.28,
+     9.4,
+     74.28,
+     17.35
+    ],
+    "src": "STEP Notecarrier-A/v2.3/3D/20210324_notecarrier-m2-al_v20.stp",
+    "note": "plug enters from above; STEP height may include a mating plug (same part is 6.75 in the XI STEP)"
+   },
+   {
+    "name": "JST PH J4 VBAT (top entry B2B-PH-SM4-TBT)",
+    "access": "top",
+    "x": 70.78,
+    "y": 25.19,
+    "w": 7.0,
+    "d": 7.95,
+    "h": 8.63,
+    "z_range": [
+     0.0,
+     8.63
+    ],
+    "bbox_xy": [
+     67.28,
+     21.21,
+     74.28,
+     29.16
+    ],
+    "src": "STEP Notecarrier-A/v2.3/3D/20210324_notecarrier-m2-al_v20.stp",
+    "note": "plug enters from above; see J3 note"
+   },
+   {
+    "name": "JST PH J12 V+ (top entry B2B-PH-SM4-TBT)",
+    "access": "top",
+    "x": 70.78,
+    "y": 34.52,
+    "w": 7.0,
+    "d": 7.95,
+    "h": 8.63,
+    "z_range": [
+     0.0,
+     8.63
+    ],
+    "bbox_xy": [
+     67.28,
+     30.55,
+     74.28,
+     38.5
+    ],
+    "src": "STEP Notecarrier-A/v2.3/3D/20210324_notecarrier-m2-al_v20.stp",
+    "note": "plug enters from above; see J3 note"
+   },
+   {
+    "name": "Qwiic J14 (vertical)",
+    "access": "top",
+    "x": 62.9,
+    "y": 31.78,
+    "w": 6.0,
+    "d": 3.6,
+    "h": 4.32,
+    "z_range": [
+     0.0,
+     4.32
+    ],
+    "bbox_xy": [
+     59.9,
+     29.98,
+     65.9,
+     33.58
+    ],
+    "src": "STEP Notecarrier-A/v2.3/3D/20210324_notecarrier-m2-al_v20.stp"
+   },
+   {
+    "name": "Qwiic J13 (vertical)",
+    "access": "top",
+    "x": 62.9,
+    "y": 26.98,
+    "w": 6.0,
+    "d": 3.59,
+    "h": 4.32,
+    "z_range": [
+     0.0,
+     4.32
+    ],
+    "bbox_xy": [
+     59.9,
+     25.18,
+     65.9,
+     28.77
+    ],
+    "src": "STEP Notecarrier-A/v2.3/3D/20210324_notecarrier-m2-al_v20.stp"
+   },
+   {
+    "name": "Nano-SIM socket J5 (SF72S006, top)",
+    "access": "top",
+    "x": 66.92,
+    "y": 45.53,
+    "w": 14.75,
+    "d": 18.95,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     59.55,
+     36.06,
+     74.3,
+     55.01
+    ],
+    "src": "KiCad port Notecarrier-A/v2.3 (marked incomplete; placements pad-exact)",
+    "note": "KiCad fab extent; STEP shows a 1.28 tall part at x 59.8-74.8, y 39.9-51.2; insertion direction not checked"
+   },
+   {
+    "name": "VIO select slide switch SW1 (CJS-1200TA)",
+    "access": "top",
+    "x": 24.52,
+    "y": 35.53,
+    "w": 2.8,
+    "d": 5.4,
+    "h": 2.52,
+    "z_range": [
+     0.0,
+     2.52
+    ],
+    "bbox_xy": [
+     23.12,
+     32.83,
+     25.92,
+     38.23
+    ],
+    "src": "STEP Notecarrier-A/v2.3/3D/20210324_notecarrier-m2-al_v20.stp",
+    "note": "1V8/3V3 select"
+   },
+   {
+    "name": "Notecard M.2 slot J6",
+    "access": "top",
+    "x": 43.05,
+    "y": 14.23,
+    "w": 21.98,
+    "d": 8.69,
+    "h": 5.52,
+    "z_range": [
+     -1.39,
+     4.13
+    ],
+    "bbox_xy": [
+     32.06,
+     9.88,
+     54.04,
+     18.57
+    ],
+    "src": "STEP Notecarrier-A/v2.3/3D/20210324_notecarrier-m2-al_v20.stp"
+   },
+   {
+    "name": "22-pin header socket J9 (front edge)",
+    "access": "top",
+    "x": 38.17,
+    "y": 1.3,
+    "w": 55.88,
+    "d": 3.04,
+    "h": 8.33,
+    "z_range": [
+     -3.25,
+     5.08
+    ],
+    "bbox_xy": [
+     10.23,
+     -0.22,
+     66.11,
+     2.82
+    ],
+    "src": "STEP Notecarrier-A/v2.3/3D/20210324_notecarrier-m2-al_v20.stp"
+   },
+   {
+    "name": "3-pin header socket J10",
+    "access": "top",
+    "x": 6.42,
+    "y": 47.02,
+    "w": 3.04,
+    "d": 7.62,
+    "h": 8.33,
+    "z_range": [
+     -3.25,
+     5.08
+    ],
+    "bbox_xy": [
+     4.9,
+     43.21,
+     7.94,
+     50.83
+    ],
+    "src": "STEP Notecarrier-A/v2.3/3D/20210324_notecarrier-m2-al_v20.stp"
+   }
+  ]
+ },
+ "notecarrier-b-v1.0": {
+  "name": "Notecarrier B v1.0 (repo hardware v1.6)",
+  "pcb": [
+   45.62,
+   45.62,
+   1.55
+  ],
+  "holes": [
+   {
+    "x": 5.03,
+    "y": 5.03,
+    "d": 3.3
+   },
+   {
+    "x": 40.59,
+    "y": 5.03,
+    "d": 3.3
+   },
+   {
+    "x": 5.03,
+    "y": 40.59,
+    "d": 3.3
+   },
+   {
+    "x": 40.59,
+    "y": 40.59,
+    "d": 3.3
+   }
+  ],
+  "max_component_height_top": 5.92,
+  "max_component_height_bottom": 2.65,
+  "notecard_seat": {
+   "m2_center": [
+    6.07,
+    22.86
+   ],
+   "standoff": [
+    40.82,
+    22.86
+   ],
+   "card_axis": "+x",
+   "card_bottom_z": 2.61,
+   "card_footprint_30x42": [
+    5.57,
+    7.86,
+    47.57,
+    37.86
+   ],
+   "standoff_hole_d": 3.7
+  },
+  "connectors": [
+   {
+    "name": "Micro-USB (power + Notecard serial)",
+    "edge": "right",
+    "offset": 31.96,
+    "z_center_above_pcb_top": 1.2,
+    "w": 7.92,
+    "h": 3.02,
+    "overhang": 1.37,
+    "z_range": [
+     -0.31,
+     2.71
+    ],
+    "bbox_xy": [
+     41.27,
+     28.0,
+     46.99,
+     35.92
+    ],
+    "src": "STEP _Legacy Hardware/Notecarrier-B/v1.6/Notecarrier-B 3D model v1.6.stp"
+   }
+  ],
+  "notes": "Datasheet (Notecarrier B v1.0): 'PCB Dimensions: 45mm x 45mm', 'Center of Mounting Holes: 36mm x 36mm'. The repo's B v1.6 drawing gives 45.62 square, holes 3.3 at 5.03 from each edge, 35.56 apart: the datasheet's 36 is the centre-to-centre spacing, not edge-to-hole. Holes and outline confirmed by drawing text and STEP. The seated Notecard overhangs the right edge by about 1.95 (card x 5.57-47.57). STEP shows male headers pointing down (pins to about 8.5 below the PCB). Bottom 2.65 = bottom-side part near the USB. Legacy board; B v2.1 (51.12 x 45.62) and B v3.1 (58.115 x 38.1) also exist in the repo. Confidence: The datasheet's 45 x 45 / 36 x 36 does not match the drawing (45.62, holes 35.56 apart); values follow the drawing and STEP.",
+  "source": "https://dev.blues.io/datasheets/notecarrier-datasheet/notecarrier-b-v1-0/ ; https://github.com/blues/note-hardware/blob/master/_Legacy%20Hardware/Notecarrier-B/v1.6/Notecarrier-B%20drawing%20v1.6.pdf ; https://github.com/blues/note-hardware/blob/master/_Legacy%20Hardware/Notecarrier-B/v1.6/Notecarrier-B%203D%20model%20v1.6.stp",
+  "confidence": "measured-from-drawing",
+  "header_pins_below_bottom": 8.49,
+  "other_features": [
+   {
+    "name": "Slide switch (CJS-1200, bottom)",
+    "access": "bottom",
+    "x": 40.82,
+    "y": 15.17,
+    "w": 2.8,
+    "d": 5.4,
+    "h": 2.52,
+    "z_range": [
+     -4.07,
+     -1.55
+    ],
+    "bbox_xy": [
+     39.42,
+     12.47,
+     42.22,
+     17.87
+    ],
+    "src": "STEP _Legacy Hardware/Notecarrier-B/v1.6/Notecarrier-B 3D model v1.6.stp",
+    "note": "function not checked"
+   },
+   {
+    "name": "Notecard M.2 slot",
+    "access": "top",
+    "x": 6.07,
+    "y": 22.86,
+    "w": 8.7,
+    "d": 21.98,
+    "h": 5.52,
+    "z_range": [
+     -1.39,
+     4.13
+    ],
+    "bbox_xy": [
+     1.72,
+     11.87,
+     10.42,
+     33.85
+    ],
+    "src": "STEP _Legacy Hardware/Notecarrier-B/v1.6/Notecarrier-B 3D model v1.6.stp"
+   }
+  ]
+ },
+ "notecarrier-r-v1.0": {
+  "name": "Notecarrier R v1.0 (Arduino MKR / Portenta)",
+  "pcb": [
+   58.12,
+   38.1,
+   1.55
+  ],
+  "holes": [
+   {
+    "x": 3.81,
+    "y": 3.81,
+    "d": 3.3
+   },
+   {
+    "x": 54.31,
+    "y": 3.81,
+    "d": 3.3
+   },
+   {
+    "x": 3.81,
+    "y": 34.29,
+    "d": 3.3
+   },
+   {
+    "x": 54.31,
+    "y": 34.29,
+    "d": 3.3
+   }
+  ],
+  "max_component_height_top": 5.92,
+  "max_component_height_bottom": 2.95,
+  "notecard_seat": {
+   "m2_center": [
+    6.17,
+    19.05
+   ],
+   "standoff": [
+    40.922,
+    19.05
+   ],
+   "card_axis": "+x",
+   "card_bottom_z": 2.61,
+   "card_footprint_30x42": [
+    5.67,
+    4.05,
+    47.67,
+    34.05
+   ],
+   "standoff_hole_d": 3.7
+  },
+  "connectors": [
+   {
+    "name": "Micro-USB (bottom side)",
+    "edge": "left",
+    "offset": 12.59,
+    "z_center_above_pcb_top": -2.75,
+    "w": 7.92,
+    "h": 3.02,
+    "overhang": 1.26,
+    "z_range": [
+     -4.26,
+     -1.24
+    ],
+    "bbox_xy": [
+     -1.26,
+     8.63,
+     4.46,
+     16.55
+    ],
+    "src": "STEP _Legacy Hardware/Notecarrier-R/v1.0/PCB + 3D + 2D/3D/20231252_notecarrier-m2-r_v1.stp",
+    "note": "mounted on the PCB bottom"
+   },
+   {
+    "name": "ESLOV (JST SH 5-pin, bottom side)",
+    "edge": "left",
+    "offset": 25.23,
+    "z_center_above_pcb_top": -3.02,
+    "w": 7.0,
+    "h": 2.95,
+    "overhang": -0.7,
+    "z_range": [
+     -4.5,
+     -1.55
+    ],
+    "bbox_xy": [
+     0.7,
+     21.73,
+     5.65,
+     28.73
+    ],
+    "src": "STEP _Legacy Hardware/Notecarrier-R/v1.0/PCB + 3D + 2D/3D/20231252_notecarrier-m2-r_v1.stp",
+    "note": "mounted on the PCB bottom"
+   }
+  ],
+  "notes": "Datasheet: 'PCB Dimensions: 58mm x 38mm', 'Center of Mounting Holes: 54mm x 34mm (measured from the edge ... furthest mounting hole)'. Holes 3.3 at x 3.81/54.31, y 3.81/34.29 from the STEP. Notecard on top; USB, ESLOV and the DIP switch are on the BOTTOM, so their wall openings sit below the PCB. Two 10-pin male headers (y 2.54 and 35.56, x 8.9-34.3) point down, pins to about 8.5 below the PCB. Bottom 2.95 = ESLOV connector. Legacy board.",
+  "source": "https://dev.blues.io/datasheets/notecarrier-datasheet/notecarrier-r-v1-0/ ; https://github.com/blues/note-hardware/blob/master/_Legacy%20Hardware/Notecarrier-R/v1.0/PCB%20%2B%203D%20%2B%202D/3D/20231252_notecarrier-m2-r_v1.stp",
+  "confidence": "datasheet",
+  "header_pins_below_bottom": 8.49,
+  "other_features": [
+   {
+    "name": "DIP switch (CHS-01TB, bottom)",
+    "access": "bottom",
+    "x": 12.21,
+    "y": 17.09,
+    "w": 2.5,
+    "d": 8.0,
+    "h": 2.52,
+    "z_range": [
+     -4.07,
+     -1.55
+    ],
+    "bbox_xy": [
+     10.96,
+     13.09,
+     13.46,
+     21.09
+    ],
+    "src": "STEP _Legacy Hardware/Notecarrier-R/v1.0/PCB + 3D + 2D/3D/20231252_notecarrier-m2-r_v1.stp",
+    "note": "function not checked"
+   },
+   {
+    "name": "Notecard M.2 slot",
+    "access": "top",
+    "x": 6.17,
+    "y": 19.05,
+    "w": 8.7,
+    "d": 21.98,
+    "h": 5.52,
+    "z_range": [
+     -1.39,
+     4.13
+    ],
+    "bbox_xy": [
+     1.82,
+     8.06,
+     10.52,
+     30.04
+    ],
+    "src": "STEP _Legacy Hardware/Notecarrier-R/v1.0/PCB + 3D + 2D/3D/20231252_notecarrier-m2-r_v1.stp"
+   }
+  ]
+ },
+ "notecard-30x42": {
+  "name": "Notecard, 30 x 42 (Cell+WiFi: NOTE-MBGLW / WBGLWT / NBGLW etc.), M.2 Key E",
+  "pcb": [
+   30.0,
+   42.0,
+   0.96
+  ],
+  "holes": [
+   {
+    "x": 15.0,
+    "y": 35.175,
+    "d": 3.5,
+    "kind": "screw hole, M2.5"
+   }
+  ],
+  "max_component_height_top": 2.35,
+  "max_component_height_bottom": 2.113,
+  "connectors": [],
+  "notes": "Datasheet: 'compact removable form factor, 30mm x 42mm'. Frame: y = 0 at the M.2 edge-finger end, component side up. Drawing (WBEXWT v2.6): 30.00 wide, 42.00 long including a 3.00 edge-finger tab. Screw hole 3.5 at (15, 35.175) from the MBGLW STEP (WBGLWT STEP: 35.275). WiFi chip antenna NN03-320 at the far end (x 22.7-29.7, y 38.7-41.7); keep metal away. u.FL labels (MAIN/GPS/WiFi) are not in the model; check the silkscreen. PCB 0.96 in the STEP (M.2 standard is 0.8). Seated on a standard carrier: card bottom 2.61 above the carrier top, top surface 3.57, tallest part about 5.92. Secured by an M2.5x4 screw into a Wurth 9774025151R standoff, 34.75 from the M.2 connector centre. Do not over-tighten (errata). Confidence: Outline is in a datasheet sentence; the screw-hole position comes only from the drawing and STEP. Checked against all 12 Cell+WiFi STEP models (MB/NB/WB GLW, NAW, EXW and the WT/WX variants): all 30 x 42 x 0.96, bottom 2.11; top 2.30-2.35, except NOTE-NBGLW and NOTE-NBNAW at 2.50 (0.15 mm more: a seated card then reaches about 6.07 on standard carriers, which the default 1 mm top_gap covers).",
+  "source": "https://dev.blues.io/datasheets/notecard-datasheet/note-mbglw/ ; https://github.com/blues/note-hardware/blob/master/Notecard/NOTE-WBGLWT%20drawing%20v2.6.PDF ; https://github.com/blues/note-hardware/blob/master/Notecard/NOTE-MBGLW%203D%20model%20v3.2.step ; https://github.com/blues/hardware-design-guide",
+  "confidence": "measured-from-drawing",
+  "other_features": [
+   {
+    "name": "u.FL J1",
+    "access": "top",
+    "x": 9.0,
+    "y": 34.83,
+    "w": 3.0,
+    "d": 3.11,
+    "h": 1.25,
+    "z_range": [
+     0.0,
+     1.25
+    ],
+    "bbox_xy": [
+     7.5,
+     33.27,
+     10.5,
+     36.38
+    ],
+    "src": "STEP Notecard/NOTE-MBGLW 3D model v3.2.step"
+   },
+   {
+    "name": "u.FL J2",
+    "access": "top",
+    "x": 20.75,
+    "y": 34.83,
+    "w": 3.0,
+    "d": 3.11,
+    "h": 1.25,
+    "z_range": [
+     0.0,
+     1.25
+    ],
+    "bbox_xy": [
+     19.25,
+     33.27,
+     22.25,
+     36.38
+    ],
+    "src": "STEP Notecard/NOTE-MBGLW 3D model v3.2.step"
+   },
+   {
+    "name": "u.FL J3",
+    "access": "top",
+    "x": 3.0,
+    "y": 34.83,
+    "w": 3.0,
+    "d": 3.11,
+    "h": 1.25,
+    "z_range": [
+     0.0,
+     1.25
+    ],
+    "bbox_xy": [
+     1.5,
+     33.27,
+     4.5,
+     36.38
+    ],
+    "src": "STEP Notecard/NOTE-MBGLW 3D model v3.2.step"
+   },
+   {
+    "name": "u.FL J4",
+    "access": "top",
+    "x": 3.0,
+    "y": 39.62,
+    "w": 3.0,
+    "d": 3.1,
+    "h": 1.25,
+    "z_range": [
+     0.0,
+     1.25
+    ],
+    "bbox_xy": [
+     1.5,
+     38.07,
+     4.5,
+     41.17
+    ],
+    "src": "STEP Notecard/NOTE-MBGLW 3D model v3.2.step"
+   },
+   {
+    "name": "Status LEDs LD1/LD2",
+    "access": "top",
+    "x": 25.6,
+    "y": 34.73,
+    "w": 1.6,
+    "d": 1.0,
+    "h": 0.2,
+    "z_range": [
+     0.0,
+     0.2
+    ],
+    "bbox_xy": [
+     24.8,
+     34.23,
+     26.4,
+     35.23
+    ],
+    "src": "STEP Notecard/NOTE-MBGLW 3D model v3.2.step"
+   }
+  ]
+ },
+ "notecard-30x35": {
+  "name": "Notecard, 30 x 35 (Cellular only: NOTE-MBGLN / MBNAN / NBGL / WBEX etc.), M.2 Key E",
+  "pcb": [
+   30.0,
+   35.0,
+   0.8
+  ],
+  "holes": [],
+  "screw_notch": {
+   "x": 15.0,
+   "y": 35.175,
+   "d": 3.5,
+   "note": "half-moon notch R1.75 cut into the far edge (centre 0.175 past the edge)"
+  },
+  "max_component_height_top": 2.35,
+  "max_component_height_bottom": 2.113,
+  "connectors": [],
+  "notes": "Hardware design guide: 'A removable and field-upgradable 30mm x 35mm system-on-a-module'. NBGL v1.5 drawing: '30x35x0.8mm', notch 'R1.75'. MBGLN v3.2 STEP: 30 x 35 x 0.80, notch centre (15, 35.175), parts 2.35 above / 2.11 below. Frame: y = 0 at the edge-finger end. Older NBGL v1.5 drawing side view: 2.25 + 0.758 + 2.485 = 5.492 overall. Confidence: Outline from the hardware design guide; the notch position comes only from the drawing and STEP.",
+  "source": "https://github.com/blues/hardware-design-guide ; https://github.com/blues/note-hardware/blob/master/Notecard/NOTE-NBGL%20drawing%20v1.5.pdf ; https://github.com/blues/note-hardware/blob/master/Notecard/NOTE-MBGLN%203D%20model%20v3.2.step",
+  "confidence": "measured-from-drawing",
+  "other_features": [
+   {
+    "name": "u.FL J1",
+    "access": "top",
+    "x": 27.6,
+    "y": 12.45,
+    "w": 3.0,
+    "d": 3.1,
+    "h": 1.25,
+    "z_range": [
+     0.0,
+     1.25
+    ],
+    "bbox_xy": [
+     26.1,
+     10.9,
+     29.1,
+     14.0
+    ],
+    "src": "STEP Notecard/NOTE-MBGLN 3D model v3.2.step"
+   },
+   {
+    "name": "u.FL J3",
+    "access": "top",
+    "x": 27.6,
+    "y": 20.65,
+    "w": 3.0,
+    "d": 3.1,
+    "h": 1.25,
+    "z_range": [
+     0.0,
+     1.25
+    ],
+    "bbox_xy": [
+     26.1,
+     19.1,
+     29.1,
+     22.2
+    ],
+    "src": "STEP Notecard/NOTE-MBGLN 3D model v3.2.step"
+   },
+   {
+    "name": "u.FL J2",
+    "access": "top",
+    "x": 27.6,
+    "y": 30.8,
+    "w": 3.0,
+    "d": 3.1,
+    "h": 1.25,
+    "z_range": [
+     0.0,
+     1.25
+    ],
+    "bbox_xy": [
+     26.1,
+     29.25,
+     29.1,
+     32.35
+    ],
+    "src": "STEP Notecard/NOTE-MBGLN 3D model v3.2.step"
+   },
+   {
+    "name": "Status LEDs LD1/LD2",
+    "access": "top",
+    "x": 22.05,
+    "y": 33.48,
+    "w": 1.6,
+    "d": 1.0,
+    "h": 0.2,
+    "z_range": [
+     0.0,
+     0.2
+    ],
+    "bbox_xy": [
+     21.25,
+     32.98,
+     22.85,
+     33.98
+    ],
+    "src": "STEP Notecard/NOTE-MBGLN 3D model v3.2.step"
+   }
+  ]
+ },
+ "starnote-skylo-ufl": {
+  "name": "Starnote for Skylo, u.FL variant (30 x 42), M.2",
+  "pcb": [
+   30.0,
+   42.0,
+   0.774
+  ],
+  "holes": [
+   {
+    "x": 15.0,
+    "y": 11.301,
+    "d": 3.5
+   }
+  ],
+  "screw_notch": {
+   "x": 15.0,
+   "y": 42.0,
+   "d": 3.5,
+   "note": "half-moon notch centred on the far edge; the screw point when seated"
+  },
+  "max_component_height_top": 2.96,
+  "max_component_height_bottom": 2.3,
+  "connectors": [
+   {
+    "name": "6-pin JST SH (SM06B-SRSS, wire-to-board to Notecard)",
+    "edge": "right",
+    "offset": 10.2,
+    "z_center_above_pcb_top": 1.48,
+    "w": 8.0,
+    "h": 2.97,
+    "overhang": -0.83,
+    "z_range": [
+     -0.01,
+     2.96
+    ],
+    "bbox_xy": [
+     24.22,
+     6.2,
+     29.17,
+     14.2
+    ],
+    "src": "STEP Starnote/Starnote for Skylo/v1.3/Starnote uFL.stp"
+   }
+  ],
+  "notes": "Datasheet table: '30mm | 42mm | 5g'; 'the u.FL variant has a single mounting hole'. Outline and holes from the STEP (x -30..0 in the file, shifted to 0..30). y = 0 at the M.2 finger end. The far-edge notch at y 42 is the screw point (on Notecarrier XS: M.2 centre to standoff 41.5). A second 3.5 hole at (15, 11.3) also exists in the model. Top 2.96 = the 6-pin JST; L76 GNSS module 2.50. Confidence: Outline is in the datasheet table; hole positions come only from the STEP.",
+  "source": "https://dev.blues.io/datasheets/starnote-datasheet/starnote-for-skylo/ ; https://github.com/blues/note-hardware/blob/master/Starnote/Starnote%20for%20Skylo/v1.3/Starnote%20uFL.stp",
+  "confidence": "measured-from-drawing",
+  "other_features": [
+   {
+    "name": "u.FL SAT + GPS (cables leave past the far edge)",
+    "access": "top",
+    "x": 15.02,
+    "y": 40.11,
+    "w": 27.57,
+    "d": 3.78,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     1.23,
+     38.22,
+     28.8,
+     42.0
+    ],
+    "src": "STEP Starnote/Starnote for Skylo/v1.3/Starnote uFL.stp",
+    "note": "two u.FL at the far end; the STEP includes cable stubs reaching y 49.8 and z 4.58"
+   }
+  ]
+ },
+ "starnote-skylo-ignion": {
+  "name": "Starnote for Skylo, Ignion onboard-antenna variant (30 x 60), M.2",
+  "pcb": [
+   30.0,
+   60.0,
+   0.774
+  ],
+  "holes": [
+   {
+    "x": 15.0,
+    "y": 11.301,
+    "d": 3.5
+   },
+   {
+    "x": 15.0,
+    "y": 42.0,
+    "d": 3.5
+   }
+  ],
+  "max_component_height_top": 2.96,
+  "max_component_height_bottom": 2.3,
+  "connectors": [
+   {
+    "name": "6-pin JST SH (SM06B-SRSS, wire-to-board to Notecard)",
+    "edge": "right",
+    "offset": 10.2,
+    "z_center_above_pcb_top": 1.48,
+    "w": 8.0,
+    "h": 2.97,
+    "overhang": -0.83,
+    "z_range": [
+     -0.01,
+     2.96
+    ],
+    "bbox_xy": [
+     24.22,
+     6.2,
+     29.17,
+     14.2
+    ],
+    "src": "STEP Starnote/Starnote for Skylo/v1.3/Starnote Antenna.stp"
+   }
+  ],
+  "notes": "Datasheet table: '30mm | 60mm | 6g'; 'The Ignion antenna variant has two mounting holes'. Holes from the STEP: 3.5 at (15, 11.3) and (15, 42.0). Chip antennas NN02 (x 0.75-12.75) and NN03 (x 22.3-29.3) at the far end, y 56.2-59.2: needs a clear sky view, so use a plastic-only lid there. Confidence: Outline is in the datasheet table; hole positions come only from the STEP.",
+  "source": "https://dev.blues.io/datasheets/starnote-datasheet/starnote-for-skylo/ ; https://github.com/blues/note-hardware/blob/master/Starnote/Starnote%20for%20Skylo/v1.3/Starnote%20Antenna.stp",
+  "confidence": "measured-from-drawing",
+  "other_features": []
+ },
+ "swan-v3.0": {
+  "name": "Swan v3.0 (Feather-format STM32L4R5)",
+  "pcb": [
+   50.8,
+   22.86,
+   1.592
+  ],
+  "holes": [],
+  "max_component_height_top": 5.97,
+  "max_component_height_bottom": 0.0,
+  "connectors": [
+   {
+    "name": "Micro-USB (FCI 10118192)",
+    "edge": "left",
+    "offset": 11.43,
+    "z_center_above_pcb_top": 1.09,
+    "w": 7.92,
+    "h": 3.36,
+    "overhang": 0.51,
+    "z_range": [
+     -0.59,
+     2.77
+    ],
+    "bbox_xy": [
+     -0.51,
+     7.47,
+     5.51,
+     15.39
+    ],
+    "src": "STEP Swan/v3.0/Feather/Swan Feather 3D model v3.0.stp"
+   },
+   {
+    "name": "JST PH battery",
+    "edge": "back",
+    "offset": 10.53,
+    "z_center_above_pcb_top": 2.81,
+    "w": 7.9,
+    "h": 5.6,
+    "overhang": -0.23,
+    "z_range": [
+     0.01,
+     5.61
+    ],
+    "bbox_xy": [
+     6.58,
+     14.03,
+     14.48,
+     22.63
+    ],
+    "src": "STEP Swan/v3.0/Feather/Swan Feather 3D model v3.0.stp"
+   }
+  ],
+  "notes": "Feather format 2.0 x 0.9 in. The Swan v3.0 datasheet gives no dimensions; outline from the STEP (50.8 x 22.86 x 1.592, corner radius 2.54). No mounting holes in the STEP or on the datasheet (the corners hold buttons). The STEP includes male Feather headers: plastic 2.34 under the PCB, pins 8.44 below it (16-pin row y 1.27, x 5.08-45.72; 12-pin row y 21.59, x 15.24-45.72). Heights exclude the headers. Tallest part 5.97 (part at the SWD header); JST PH 5.61.",
+  "source": "https://dev.blues.io/datasheets/swan-datasheet/swan-v3-0/ ; https://github.com/blues/note-hardware/blob/master/Swan/v3.0/Feather/Swan%20Feather%20PCB%20v3.0.pdf ; https://github.com/blues/note-hardware/blob/master/Swan/v3.0/Feather/Swan%20Feather%203D%20model%20v3.0.stp",
+  "confidence": "measured-from-drawing",
+  "header_pins_below_bottom": 8.44,
+  "other_features": [
+   {
+    "name": "Qwiic (vertical, top entry)",
+    "access": "top",
+    "x": 35.47,
+    "y": 17.71,
+    "w": 6.0,
+    "d": 3.6,
+    "h": 4.32,
+    "z_range": [
+     0.0,
+     4.32
+    ],
+    "bbox_xy": [
+     32.47,
+     15.91,
+     38.47,
+     19.51
+    ],
+    "src": "STEP Swan/v3.0/Feather/Swan Feather 3D model v3.0.stp"
+   },
+   {
+    "name": "SWD header (FTSH-107, 2x7 1.27 mm)",
+    "access": "top",
+    "x": 45.3,
+    "y": 11.44,
+    "w": 5.84,
+    "d": 8.89,
+    "h": 5.97,
+    "z_range": [
+     0.0,
+     5.97
+    ],
+    "bbox_xy": [
+     42.38,
+     6.99,
+     48.22,
+     15.88
+    ],
+    "src": "STEP Swan/v3.0/Feather/Swan Feather 3D model v3.0.stp"
+   },
+   {
+    "name": "Button, front-left corner",
+    "access": "top",
+    "x": 3.14,
+    "y": 4.44,
+    "w": 4.6,
+    "d": 3.2,
+    "h": 2.57,
+    "z_range": [
+     -0.07,
+     2.5
+    ],
+    "bbox_xy": [
+     0.84,
+     2.84,
+     5.44,
+     6.04
+    ],
+    "src": "STEP Swan/v3.0/Feather/Swan Feather 3D model v3.0.stp",
+    "note": "role not checked (Cygnet has USER_BTN here)"
+   },
+   {
+    "name": "Button, front-right corner",
+    "access": "top",
+    "x": 47.45,
+    "y": 3.35,
+    "w": 5.23,
+    "d": 5.24,
+    "h": 2.57,
+    "z_range": [
+     -0.07,
+     2.5
+    ],
+    "bbox_xy": [
+     44.83,
+     0.73,
+     50.06,
+     5.97
+    ],
+    "src": "STEP Swan/v3.0/Feather/Swan Feather 3D model v3.0.stp",
+    "note": "role not checked (Cygnet has BOOT0 here)"
+   },
+   {
+    "name": "Button, back-right corner",
+    "access": "top",
+    "x": 47.45,
+    "y": 19.52,
+    "w": 5.23,
+    "d": 5.24,
+    "h": 2.57,
+    "z_range": [
+     -0.07,
+     2.5
+    ],
+    "bbox_xy": [
+     44.83,
+     16.9,
+     50.06,
+     22.14
+    ],
+    "src": "STEP Swan/v3.0/Feather/Swan Feather 3D model v3.0.stp",
+    "note": "role not checked (Cygnet has NRST here)"
+   },
+   {
+    "name": "LED near micro-USB",
+    "access": "top",
+    "x": 7.89,
+    "y": 11.43,
+    "w": 1.01,
+    "d": 0.5,
+    "h": 0.45,
+    "z_range": [
+     0.0,
+     0.45
+    ],
+    "bbox_xy": [
+     7.39,
+     11.18,
+     8.4,
+     11.68
+    ],
+    "src": "STEP Swan/v3.0/Feather/Swan Feather 3D model v3.0.stp",
+    "note": "colour/role not checked"
+   },
+   {
+    "name": "LED near JST",
+    "access": "top",
+    "x": 20.4,
+    "y": 18.66,
+    "w": 0.5,
+    "d": 1.01,
+    "h": 0.45,
+    "z_range": [
+     0.0,
+     0.45
+    ],
+    "bbox_xy": [
+     20.15,
+     18.15,
+     20.65,
+     19.16
+    ],
+    "src": "STEP Swan/v3.0/Feather/Swan Feather 3D model v3.0.stp",
+    "note": "colour/role not checked"
+   }
+  ]
+ },
+ "cygnet-v1.2": {
+  "name": "Cygnet v1.2 (Feather-format STM32L433)",
+  "pcb": [
+   50.8,
+   22.86,
+   1.72
+  ],
+  "holes": [],
+  "max_component_height_top": 6.13,
+  "max_component_height_bottom": null,
+  "connectors": [
+   {
+    "name": "USB-C J1 (12402012E212A)",
+    "edge": "left",
+    "offset": 11.41,
+    "z_center_above_pcb_top": 1.24,
+    "w": 8.94,
+    "h": 4.16,
+    "overhang": 0.72,
+    "z_range": [
+     -0.84,
+     3.32
+    ],
+    "bbox_xy": [
+     -0.72,
+     6.94,
+     6.63,
+     15.88
+    ],
+    "src": "KiCad Cygnet/v1.2/KiCad_format/Cygnet.kicad_pcb",
+    "note": "height from the same part in the Notecarrier F/X STEPs"
+   },
+   {
+    "name": "JST PH battery J6",
+    "edge": "back",
+    "offset": 11.13,
+    "z_center_above_pcb_top": 2.8,
+    "w": 7.9,
+    "h": 5.6,
+    "overhang": -0.21,
+    "z_range": [
+     0.0,
+     5.6
+    ],
+    "bbox_xy": [
+     7.18,
+     15.8,
+     15.08,
+     22.65
+    ],
+    "src": "KiCad Cygnet/v1.2/KiCad_format/Cygnet.kicad_pcb",
+    "note": "height from S2B-PH-SM4-TB in other Blues STEPs"
+   }
+  ],
+  "notes": "No dimensions on the datasheet; no STEP published. Outline from KiCad (50.8 x 22.86, thickness 1.72). No mounting holes (KiCad and the PCB drawing). Castellated edges. Heights are borrowed from the same part numbers measured in other Blues STEP files, so treat them as estimates. Bottom-side parts not checked: null.",
+  "source": "https://dev.blues.io/datasheets/cygnet-datasheet/cygnet-v1-2/ ; https://github.com/blues/note-hardware/blob/master/Cygnet/v1.2/PCB%20Drawing.pdf ; https://github.com/blues/note-hardware/blob/master/Cygnet/v1.2/KiCad_format/Cygnet.kicad_pcb",
+  "confidence": "measured-from-drawing",
+  "other_features": [
+   {
+    "name": "Qwiic J4 (BM04B-SRSS-TBT, vertical)",
+    "access": "top",
+    "x": 37.58,
+    "y": 17.64,
+    "w": 6.0,
+    "d": 2.9,
+    "h": 4.3,
+    "z_range": [
+     0.0,
+     4.3
+    ],
+    "bbox_xy": [
+     34.58,
+     16.19,
+     40.58,
+     19.09
+    ],
+    "src": "KiCad Cygnet/v1.2/KiCad_format/Cygnet.kicad_pcb",
+    "note": "height from the CX STEP"
+   },
+   {
+    "name": "SWD header J5 (FTSH-107-01-L-DV-K)",
+    "access": "top",
+    "x": 44.98,
+    "y": 11.5,
+    "w": 5.21,
+    "d": 9.01,
+    "h": 6.12,
+    "z_range": [
+     0.01,
+     6.13
+    ],
+    "bbox_xy": [
+     42.38,
+     6.99,
+     47.59,
+     16.0
+    ],
+    "src": "KiCad Cygnet/v1.2/KiCad_format/Cygnet.kicad_pcb",
+    "note": "height from the CX STEP"
+   },
+   {
+    "name": "USER_BTN SW3",
+    "access": "top",
+    "x": 3.05,
+    "y": 4.38,
+    "w": 4.2,
+    "d": 2.15,
+    "h": 2.5,
+    "z_range": [
+     0.0,
+     2.5
+    ],
+    "bbox_xy": [
+     0.95,
+     3.31,
+     5.15,
+     5.46
+    ],
+    "src": "KiCad Cygnet/v1.2/KiCad_format/Cygnet.kicad_pcb",
+    "note": "height from SKRPADE010 in the CX STEP"
+   },
+   {
+    "name": "NRST button SW2 (45 deg)",
+    "access": "top",
+    "x": 47.33,
+    "y": 19.47,
+    "w": 4.49,
+    "d": 4.48,
+    "h": 2.5,
+    "z_range": [
+     0.0,
+     2.5
+    ],
+    "bbox_xy": [
+     45.08,
+     17.23,
+     49.57,
+     21.71
+    ],
+    "src": "KiCad Cygnet/v1.2/KiCad_format/Cygnet.kicad_pcb",
+    "note": "height from SKRPABE010 in the CX STEP"
+   },
+   {
+    "name": "BOOT0 button SW1 (45 deg)",
+    "access": "top",
+    "x": 47.44,
+    "y": 3.33,
+    "w": 4.49,
+    "d": 4.49,
+    "h": 2.5,
+    "z_range": [
+     0.0,
+     2.5
+    ],
+    "bbox_xy": [
+     45.19,
+     1.09,
+     49.68,
+     5.58
+    ],
+    "src": "KiCad Cygnet/v1.2/KiCad_format/Cygnet.kicad_pcb",
+    "note": "height from SKRPADE010 in the CX STEP"
+   },
+   {
+    "name": "LED_BUILTIN LD1 (red)",
+    "access": "top",
+    "x": 9.71,
+    "y": 11.41,
+    "w": 1.1,
+    "d": null,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     9.16,
+     11.41,
+     10.26,
+     11.41
+    ],
+    "src": "KiCad Cygnet/v1.2/KiCad_format/Cygnet.kicad_pcb",
+    "note": "KiCad pad centres; height not known"
+   },
+   {
+    "name": "Charge LED LD2 (yellow)",
+    "access": "top",
+    "x": 19.43,
+    "y": 18.34,
+    "w": 1.1,
+    "d": null,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     18.88,
+     18.34,
+     19.98,
+     18.34
+    ],
+    "src": "KiCad Cygnet/v1.2/KiCad_format/Cygnet.kicad_pcb",
+    "note": "KiCad pad centres; height not known"
+   }
+  ]
+ },
+ "scoop-v1.0": {
+  "name": "Scoop v1.0 (lithium-ion capacitor power board)",
+  "pcb": [
+   59.69,
+   20.32,
+   1.589
+  ],
+  "holes": [
+   {
+    "x": 11.43,
+    "y": 10.16,
+    "d": 2.4
+   },
+   {
+    "x": 57.29,
+    "y": 2.4,
+    "d": 2.4
+   },
+   {
+    "x": 57.29,
+    "y": 17.92,
+    "d": 2.4
+   }
+  ],
+  "max_component_height_top": 13.66,
+  "max_component_height_bottom": 1.15,
+  "connectors": [
+   {
+    "name": "JST PH J1 CHG input (4.8-24 V)",
+    "edge": "left",
+    "offset": 5.08,
+    "z_center_above_pcb_top": 2.8,
+    "w": 7.9,
+    "h": 5.6,
+    "overhang": -0.52,
+    "z_range": [
+     0.0,
+     5.6
+    ],
+    "bbox_xy": [
+     0.52,
+     1.13,
+     9.12,
+     9.03
+    ],
+    "src": "STEP Scoop/v1.0/992-00084-A_3D_Model.step + KiCad"
+   },
+   {
+    "name": "JST PH J2 OUT (2.5-3.8 V)",
+    "edge": "left",
+    "offset": 15.24,
+    "z_center_above_pcb_top": 2.8,
+    "w": 7.9,
+    "h": 5.6,
+    "overhang": -0.52,
+    "z_range": [
+     0.0,
+     5.6
+    ],
+    "bbox_xy": [
+     0.52,
+     11.29,
+     9.12,
+     19.19
+    ],
+    "src": "STEP Scoop/v1.0/992-00084-A_3D_Model.step + KiCad"
+   }
+  ],
+  "notes": "Datasheet: '59.69mm (2.35 inches) wide', '20.32mm (0.80 inches) tall', '14.16mm (0.56 inches) deep', 'three 2.4mm mounting holes for M2 screws'. Hole x/y from KiCad. The 250F capacitor lies on top (to 13.03); its model also reaches 1.15 below the PCB bottom (probably lead tails, not checked); a hold-down wire reaches 13.66. STEP total 13.66 + 1.59 = 15.25, more than the datasheet's 14.16 deep: allow the larger. Two 5 mm slots at (37.0, 3.81) and (37.0, 16.51) are for the hold-down, not mounting. 2-pin header pads at the corners: the STEP shows male headers fitted pointing down (see header_pins_below_bottom); excluded from the bottom height. Confidence: Outline and hole size are in the datasheet; hole positions come only from KiCad.",
+  "source": "https://dev.blues.io/datasheets/scoop-datasheet/ ; https://github.com/blues/note-hardware/blob/master/Scoop/v1.0/992-00084-A_Overview.pdf ; https://github.com/blues/note-hardware/blob/master/Scoop/v1.0/992-00084-A_3D_Model.step ; https://github.com/blues/note-hardware/blob/master/Scoop/v1.0/KiCad_format/Scoop.kicad_pcb",
+  "confidence": "measured-from-drawing",
+  "header_pins_below_bottom": 8.37,
+  "other_features": []
+ },
+ "adafruit-feather-generic": {
+  "name": "Generic Adafruit Feather footprint (2.0 x 0.9 in)",
+  "pcb": [
+   50.8,
+   22.86,
+   null
+  ],
+  "holes": [
+   {
+    "x": 2.54,
+    "y": 2.54,
+    "d": 2.5
+   },
+   {
+    "x": 48.26,
+    "y": 2.54,
+    "d": 2.54
+   },
+   {
+    "x": 2.54,
+    "y": 20.32,
+    "d": 2.5
+   },
+   {
+    "x": 48.26,
+    "y": 20.32,
+    "d": 2.54
+   }
+  ],
+  "max_component_height_top": null,
+  "max_component_height_bottom": null,
+  "connectors": [
+   {
+    "name": "Micro-USB (centre left)",
+    "edge": "left",
+    "offset": 11.43,
+    "z_center_above_pcb_top": null,
+    "w": null,
+    "h": null,
+    "overhang": null,
+    "z_range": null,
+    "bbox_xy": null,
+    "src": "Adafruit Feather M0 Basic rev C Eagle board",
+    "note": "centre (4.445, 11.43) from the Eagle board (part 4UCONN_20329); opening size not in the source"
+   }
+  ],
+  "notes": "Adafruit Feather spec: 'The classic Feather and Wing size is 0.9\" x 2.0\" with 0.1\" holes at each corner', 16-pin strip 'centered 1.0\" from the left edge', 12-pin strip '1.2\" from the left side', strips '0.8\"' apart, micro USB 'in the center left', LiPo connector '0.425\" from the left edge'. Hole centres 0.1 in from each edge, from the Feather M0 Basic Eagle board (2.5 plated left / 2.54 right). Thickness and heights vary by board: null.",
+  "source": "https://learn.adafruit.com/adafruit-feather/feather-specification ; https://github.com/adafruit/Adafruit-Feather-M0-Basic-Proto-PCB",
+  "confidence": "measured-from-drawing",
+  "other_features": [
+   {
+    "name": "JST PH battery (0.425 in from the left edge)",
+    "access": "top",
+    "x": 10.79,
+    "y": 19.3,
+    "w": null,
+    "d": null,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     10.79,
+     19.3,
+     10.79,
+     19.3
+    ],
+    "src": "Adafruit Feather M0 Basic rev C Eagle board",
+    "note": "centre only; plug enters from the back edge"
+   },
+   {
+    "name": "16-pin header row",
+    "access": "top",
+    "x": 25.4,
+    "y": 1.27,
+    "w": 38.1,
+    "d": null,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     6.35,
+     1.27,
+     44.45,
+     1.27
+    ],
+    "src": "Feather spec"
+   },
+   {
+    "name": "12-pin header row",
+    "access": "top",
+    "x": 30.48,
+    "y": 21.59,
+    "w": 27.94,
+    "d": null,
+    "h": null,
+    "z_range": null,
+    "bbox_xy": [
+     16.51,
+     21.59,
+     44.45,
+     21.59
+    ],
+    "src": "Feather spec"
+   }
+  ]
+ },
+ "sparkfun-qwiic-1x1": {
+  "name": "SparkFun Qwiic 1 x 1 in breakout (example layout)",
+  "pcb": [
+   25.4,
+   25.4,
+   null
+  ],
+  "holes": [
+   {
+    "x": 2.54,
+    "y": 2.54,
+    "d": 3.302
+   },
+   {
+    "x": 22.86,
+    "y": 2.54,
+    "d": 3.302
+   },
+   {
+    "x": 2.54,
+    "y": 22.86,
+    "d": 3.302
+   },
+   {
+    "x": 22.86,
+    "y": 22.86,
+    "d": 3.302
+   }
+  ],
+  "max_component_height_top": null,
+  "max_component_height_bottom": null,
+  "connectors": [
+   {
+    "name": "Qwiic J1 (JST SH 4-pin, right angle)",
+    "edge": "left",
+    "offset": 12.7,
+    "z_center_above_pcb_top": null,
+    "w": null,
+    "h": null,
+    "overhang": null,
+    "z_range": null,
+    "bbox_xy": null,
+    "src": "SparkFun Qwiic Hall Effect TMAG5273 1x1 Eagle board",
+    "note": "footprint origin only; faces the left edge"
+   },
+   {
+    "name": "Qwiic J2 (JST SH 4-pin, right angle)",
+    "edge": "right",
+    "offset": 12.7,
+    "z_center_above_pcb_top": null,
+    "w": null,
+    "h": null,
+    "overhang": null,
+    "z_range": null,
+    "bbox_xy": null,
+    "src": "SparkFun Qwiic Hall Effect TMAG5273 1x1 Eagle board",
+    "note": "footprint origin only; faces the right edge"
+   }
+  ],
+  "notes": "SparkFun: 'standard 0.13\" mounting holes ... compatible with 4-40 screws'; '1\" x 1\" (Standard)' with four holes. SparkFun staff say there is no official hole pattern. Values from one 1x1 board (TMAG5273): holes 3.302 at 0.1 in from each edge, 20.32 apart; Qwiic connectors centred on the left and right edges. Check the actual board.",
+  "source": "https://docs.sparkfun.com/SparkFun_Qwiic_Hall_Effect_Sensor_TMAG5273/hardware_overview ; https://github.com/sparkfun/SparkFun_Qwiic_Hall_Effect_Sensor_TMAG5273",
+  "confidence": "measured-from-drawing",
+  "other_features": []
+ },
+ "notecarrier-pi-v2.0": {
+  "name": "Notecarrier Pi v2.0 (Raspberry Pi HAT)",
+  "pcb": [
+   65.0,
+   56.5,
+   1.58
+  ],
+  "holes": [
+   {
+    "x": 3.5,
+    "y": 3.5,
+    "d": 2.7
+   },
+   {
+    "x": 61.5,
+    "y": 3.5,
+    "d": 2.7
+   },
+   {
+    "x": 3.5,
+    "y": 52.5,
+    "d": 2.7
+   },
+   {
+    "x": 61.5,
+    "y": 52.5,
+    "d": 2.7
+   }
+  ],
+  "max_component_height_top": 8.47,
+  "max_component_height_bottom": 8.51,
+  "connectors": [
+   {
+    "name": "J2 NanoSIM - SF72S006VBAR2500",
+    "edge": "front",
+    "offset": 35.47,
+    "z_center_above_pcb_top": -2.18,
+    "w": 11.28,
+    "h": 1.28,
+    "overhang": -0.18,
+    "z_range": [
+     -2.82,
+     -1.54
+    ],
+    "bbox_xy": [
+     29.82,
+     0.18,
+     41.11,
+     15.03
+    ],
+    "kind": "sim"
+   },
+   {
+    "name": "J4 10118192-0002LF",
+    "edge": "left",
+    "offset": 12.2,
+    "z_center_above_pcb_top": -2.63,
+    "w": 7.92,
+    "h": 3.36,
+    "overhang": 0.51,
+    "z_range": [
+     -4.31,
+     -0.95
+    ],
+    "bbox_xy": [
+     -0.51,
+     8.24,
+     5.51,
+     16.16
+    ],
+    "kind": "micro-usb",
+    "note": "sticks out 0.51 mm past the PCB edge: needs clearance or an opening"
+   }
+  ],
+  "edge_candidates": [],
+  "other_features": [
+   {
+    "name": "J5 BM04B-SRSS-TBT(LF)(SN)",
+    "access": "top",
+    "x": 52.974,
+    "y": 16.436,
+    "w": 7.0,
+    "d": 4.4,
+    "bbox_xy": [
+     50.97,
+     15.56,
+     57.97,
+     19.96
+    ]
+   },
+   {
+    "name": "J6 BM04B-SRSS-TBT(LF)(SN)",
+    "access": "top",
+    "x": 52.974,
+    "y": 7.796,
+    "w": 7.0,
+    "d": 4.4,
+    "bbox_xy": [
+     50.97,
+     6.92,
+     57.97,
+     11.32
+    ]
+   },
+   {
+    "name": "OBJ1 9774025151R",
+    "access": "top",
+    "x": 24.0,
+    "y": 9.0,
+    "w": 6.6,
+    "d": 6.6,
+    "bbox_xy": [
+     20.7,
+     5.7,
+     27.3,
+     12.3
+    ]
+   }
+  ],
+  "notes": "Raspberry Pi HAT: J1 stacking header on the bottom mates with the Pi; its pins reach 8.47 mm above the PCB top, which is taller than a seated Notecard (about 5.9 mm), so no extra top height is added; a real product enclosure must hold the Pi too; OBJ1 DIST-WASMSIM0250 hole d3.7 at (24.0, 9.0): connector or part peg",
+  "source": "https://github.com/blues/note-hardware/tree/master/Notecarrier-Pi/v2.0 ; boards/note-hardware/Notecarrier-Pi/v2.0/KiCad_format/Notecarrier-Pi.kicad_pcb ; boards/note-hardware/Notecarrier-Pi/v2.0/Notecarrier-Pi 3D model v2.stp",
+  "confidence": "measured-from-drawing",
+  "step_transform_default": {
+   "translate": [
+    65.0,
+    -0.0
+   ],
+   "pcb_bottom_z": -1.54
+  }
+ },
+ "adafruit-vl53l1x-3967": {
+  "name": "Adafruit VL53L1X Time of Flight distance sensor, STEMMA QT (PID 3967)",
+  "pcb": [
+   25.4,
+   17.78,
+   1.57
+  ],
+  "holes": [
+   {
+    "x": 2.54,
+    "y": 2.54,
+    "d": 2.5
+   },
+   {
+    "x": 22.86,
+    "y": 2.54,
+    "d": 2.5
+   },
+   {
+    "x": 2.54,
+    "y": 15.24,
+    "d": 2.5
+   },
+   {
+    "x": 22.86,
+    "y": 15.24,
+    "d": 2.5
+   }
+  ],
+  "max_component_height_top": 2.96,
+  "max_component_height_bottom": 0.0,
+  "connectors": [
+   {
+    "name": "STEMMA QT port 1 (JST SH 4-pin, horizontal)",
+    "kind": "jst-sh",
+    "edge": "left",
+    "offset": 8.89,
+    "z_center_above_pcb_top": 1.48,
+    "w": 6.0,
+    "h": 2.96,
+    "overhang": -0.19,
+    "z_range": [
+     0.0,
+     2.96
+    ],
+    "bbox_xy": [
+     0.19,
+     5.89,
+     5.14,
+     11.89
+    ],
+    "src": "Adafruit_CAD_Parts STEP, measured in FreeCAD (PCB solid bbox, hole circles, part bboxes)"
+   },
+   {
+    "name": "STEMMA QT port 2 (JST SH 4-pin, horizontal)",
+    "kind": "jst-sh",
+    "edge": "right",
+    "offset": 8.89,
+    "z_center_above_pcb_top": 1.48,
+    "w": 6.0,
+    "h": 2.96,
+    "overhang": -0.19,
+    "z_range": [
+     0.0,
+     2.96
+    ],
+    "bbox_xy": [
+     20.26,
+     5.89,
+     25.21,
+     11.89
+    ],
+    "src": "Adafruit_CAD_Parts STEP, measured in FreeCAD (PCB solid bbox, hole circles, part bboxes)"
+   }
+  ],
+  "notes": "STEP file: boards/step/adafruit/adafruit-3967-vl53l1x.step (from https://github.com/adafruit/Adafruit_CAD_Parts). PCB 1.57 thick; holes are M2.5 clearance, 2.54 in from both edges.",
+  "source": "http://adafru.it/3967 ; https://github.com/adafruit/Adafruit_CAD_Parts",
+  "confidence": "measured-from-drawing",
+  "other_features": [
+   {
+    "name": "VL53L1X sensor module (emitter + receiver)",
+    "access": "top",
+    "x": 12.7,
+    "y": 8.86,
+    "w": 2.5,
+    "d": 4.9,
+    "h": 1.6,
+    "z_range": [
+     0.3,
+     1.6
+    ],
+    "bbox_xy": [
+     11.45,
+     6.41,
+     13.95,
+     11.31
+    ],
+    "src": "Adafruit_CAD_Parts STEP, measured in FreeCAD (PCB solid bbox, hole circles, part bboxes) ; optics: ST VL53L1X datasheet DS12385 Rev 8, Fig. 19 (outline drawing 2/3) and Table 2 ; https://www.st.com/resource/en/datasheet/vl53l1x.pdf",
+    "note": "Window must pass the exclusion cones: receiver 39.60 deg full angle from d1.08, emitter 36.50 deg from d0.84, both at the module top (datum A), centres 3.0 +-0.02 apart along the module's long (y) axis. Receiver FoV 27 deg diagonal (programmable 15-27)."
+   }
+  ],
+  "step_transform_default": {
+   "translate": [
+    0.0,
+    0.0
+   ],
+   "pcb_bottom_z": 0.0
+  }
+ },
+ "adafruit-sht40-4885": {
+  "name": "Adafruit SHT40 temperature & humidity sensor, STEMMA QT (PID 4885)",
+  "pcb": [
+   25.4,
+   17.78,
+   1.57
+  ],
+  "holes": [
+   {
+    "x": 2.54,
+    "y": 2.54,
+    "d": 2.5
+   },
+   {
+    "x": 22.86,
+    "y": 2.54,
+    "d": 2.5
+   },
+   {
+    "x": 2.54,
+    "y": 15.24,
+    "d": 2.5
+   },
+   {
+    "x": 22.86,
+    "y": 15.24,
+    "d": 2.5
+   }
+  ],
+  "max_component_height_top": 2.96,
+  "max_component_height_bottom": 0.0,
+  "connectors": [
+   {
+    "name": "STEMMA QT port 1 (JST SH 4-pin, horizontal)",
+    "kind": "jst-sh",
+    "edge": "left",
+    "offset": 8.89,
+    "z_center_above_pcb_top": 1.48,
+    "w": 6.0,
+    "h": 2.96,
+    "overhang": -0.19,
+    "z_range": [
+     0.0,
+     2.96
+    ],
+    "bbox_xy": [
+     0.19,
+     5.89,
+     5.14,
+     11.89
+    ],
+    "src": "Adafruit_CAD_Parts STEP, measured in FreeCAD (PCB solid bbox, hole circles, part bboxes)"
+   },
+   {
+    "name": "STEMMA QT port 2 (JST SH 4-pin, horizontal)",
+    "kind": "jst-sh",
+    "edge": "right",
+    "offset": 8.89,
+    "z_center_above_pcb_top": 1.48,
+    "w": 6.0,
+    "h": 2.96,
+    "overhang": -0.19,
+    "z_range": [
+     0.0,
+     2.96
+    ],
+    "bbox_xy": [
+     20.26,
+     5.89,
+     25.21,
+     11.89
+    ],
+    "src": "Adafruit_CAD_Parts STEP, measured in FreeCAD (PCB solid bbox, hole circles, part bboxes)"
+   }
+  ],
+  "notes": "Needs air: vents over the board. STEP file: boards/step/adafruit/adafruit-4885-sht40.step (from https://github.com/adafruit/Adafruit_CAD_Parts). PCB 1.57 thick; holes are M2.5 clearance, 2.54 in from both edges.",
+  "source": "http://adafru.it/4885 ; https://github.com/adafruit/Adafruit_CAD_Parts",
+  "confidence": "measured-from-drawing",
+  "other_features": [],
+  "step_transform_default": {
+   "translate": [
+    0.0,
+    0.0
+   ],
+   "pcb_bottom_z": 0.0
+  }
+ },
+ "adafruit-ltc4311-4756": {
+  "name": "Adafruit LTC4311 I2C extender / active terminator, STEMMA QT (PID 4756)",
+  "pcb": [
+   25.4,
+   17.78,
+   1.57
+  ],
+  "holes": [
+   {
+    "x": 2.54,
+    "y": 2.54,
+    "d": 2.5
+   },
+   {
+    "x": 22.86,
+    "y": 2.54,
+    "d": 2.5
+   },
+   {
+    "x": 2.54,
+    "y": 15.24,
+    "d": 2.5
+   },
+   {
+    "x": 22.86,
+    "y": 15.24,
+    "d": 2.5
+   }
+  ],
+  "max_component_height_top": 2.96,
+  "max_component_height_bottom": 0.0,
+  "connectors": [
+   {
+    "name": "STEMMA QT port 1 (JST SH 4-pin, horizontal)",
+    "kind": "jst-sh",
+    "edge": "left",
+    "offset": 8.89,
+    "z_center_above_pcb_top": 1.48,
+    "w": 6.0,
+    "h": 2.96,
+    "overhang": -0.32,
+    "z_range": [
+     0.0,
+     2.96
+    ],
+    "bbox_xy": [
+     0.32,
+     5.89,
+     5.27,
+     11.89
+    ],
+    "src": "Adafruit_CAD_Parts STEP, measured in FreeCAD (PCB solid bbox, hole circles, part bboxes)"
+   },
+   {
+    "name": "STEMMA QT port 2 (JST SH 4-pin, horizontal)",
+    "kind": "jst-sh",
+    "edge": "right",
+    "offset": 8.89,
+    "z_center_above_pcb_top": 1.48,
+    "w": 6.0,
+    "h": 2.96,
+    "overhang": -0.32,
+    "z_range": [
+     0.0,
+     2.96
+    ],
+    "bbox_xy": [
+     20.13,
+     5.89,
+     25.08,
+     11.89
+    ],
+    "src": "Adafruit_CAD_Parts STEP, measured in FreeCAD (PCB solid bbox, hole circles, part bboxes)"
+   }
+  ],
+  "notes": "STEP file: boards/step/adafruit/adafruit-4756-ltc4311.step (from https://github.com/adafruit/Adafruit_CAD_Parts). PCB 1.57 thick; holes are M2.5 clearance, 2.54 in from both edges.",
+  "source": "http://adafru.it/4756 ; https://github.com/adafruit/Adafruit_CAD_Parts",
+  "confidence": "measured-from-drawing",
+  "other_features": [],
+  "step_transform_default": {
+   "translate": [
+    0.0,
+    0.0
+   ],
+   "pcb_bottom_z": 0.0
+  }
+ },
+ "adafruit-lis3dh-2809": {
+  "name": "Adafruit LIS3DH triple-axis accelerometer, STEMMA QT (PID 2809)",
+  "pcb": [
+   17.78,
+   25.4,
+   1.57
+  ],
+  "holes": [
+   {
+    "x": 2.54,
+    "y": 2.54,
+    "d": 2.5
+   },
+   {
+    "x": 15.24,
+    "y": 2.54,
+    "d": 2.5
+   },
+   {
+    "x": 2.54,
+    "y": 22.86,
+    "d": 2.5
+   },
+   {
+    "x": 15.24,
+    "y": 22.86,
+    "d": 2.5
+   }
+  ],
+  "max_component_height_top": 2.96,
+  "max_component_height_bottom": 0.0,
+  "connectors": [
+   {
+    "name": "STEMMA QT port 1 (JST SH 4-pin, horizontal)",
+    "kind": "jst-sh",
+    "edge": "front",
+    "offset": 8.89,
+    "z_center_above_pcb_top": 1.48,
+    "w": 6.0,
+    "h": 2.96,
+    "overhang": -0.06,
+    "z_range": [
+     0.0,
+     2.96
+    ],
+    "bbox_xy": [
+     5.89,
+     0.06,
+     11.89,
+     5.02
+    ],
+    "src": "Adafruit_CAD_Parts STEP, measured in FreeCAD (PCB solid bbox, hole circles, part bboxes)"
+   },
+   {
+    "name": "STEMMA QT port 2 (JST SH 4-pin, horizontal)",
+    "kind": "jst-sh",
+    "edge": "back",
+    "offset": 8.89,
+    "z_center_above_pcb_top": 1.48,
+    "w": 6.0,
+    "h": 2.96,
+    "overhang": -0.06,
+    "z_range": [
+     0.0,
+     2.96
+    ],
+    "bbox_xy": [
+     5.89,
+     20.38,
+     11.89,
+     25.34
+    ],
+    "src": "Adafruit_CAD_Parts STEP, measured in FreeCAD (PCB solid bbox, hole circles, part bboxes)"
+   }
+  ],
+  "notes": "Portrait board: connectors on the front and back edges. STEP file: boards/step/adafruit/adafruit-2809-lis3dh.step (from https://github.com/adafruit/Adafruit_CAD_Parts). PCB 1.57 thick; holes are M2.5 clearance, 2.54 in from both edges.",
+  "source": "http://adafru.it/2809 ; https://github.com/adafruit/Adafruit_CAD_Parts",
+  "confidence": "measured-from-drawing",
+  "other_features": [],
+  "step_transform_default": {
+   "translate": [
+    0.0,
+    0.0
+   ],
+   "pcb_bottom_z": 0.0
+  }
+ },
+ "adafruit-qt-hub-5625": {
+  "name": "Adafruit STEMMA QT 5-port hub (PID 5625)",
+  "pcb": [
+   25.4,
+   17.78,
+   1.57
+  ],
+  "holes": [
+   {
+    "x": 2.54,
+    "y": 2.54,
+    "d": 2.5
+   },
+   {
+    "x": 22.86,
+    "y": 2.54,
+    "d": 2.5
+   },
+   {
+    "x": 2.54,
+    "y": 15.24,
+    "d": 2.5
+   },
+   {
+    "x": 22.86,
+    "y": 15.24,
+    "d": 2.5
+   }
+  ],
+  "max_component_height_top": 4.3,
+  "max_component_height_bottom": 0.0,
+  "connectors": [],
+  "notes": "Five vertical connectors 4.25 tall in the STEP: cables leave through the lid. Check the real board. STEP file: boards/step/adafruit/adafruit-5625-qt-hub.step (from https://github.com/adafruit/Adafruit_CAD_Parts). PCB 1.57 thick; holes are M2.5 clearance, 2.54 in from both edges.",
+  "source": "http://adafru.it/5625 ; https://github.com/adafruit/Adafruit_CAD_Parts",
+  "confidence": "measured-from-drawing",
+  "other_features": [
+   {
+    "name": "STEMMA QT port 1 (JST SH, vertical: cable leaves upward)",
+    "access": "top",
+    "x": 2.14,
+    "y": 8.82,
+    "w": 2.9,
+    "d": 6.0,
+    "h": 4.25,
+    "z_range": [
+     0.05,
+     4.3
+    ],
+    "src": "Adafruit_CAD_Parts STEP, measured in FreeCAD (PCB solid bbox, hole circles, part bboxes)"
+   },
+   {
+    "name": "STEMMA QT port 2 (JST SH, vertical: cable leaves upward)",
+    "access": "top",
+    "x": 7.22,
+    "y": 8.82,
+    "w": 2.9,
+    "d": 6.0,
+    "h": 4.25,
+    "z_range": [
+     0.05,
+     4.3
+    ],
+    "src": "Adafruit_CAD_Parts STEP, measured in FreeCAD (PCB solid bbox, hole circles, part bboxes)"
+   },
+   {
+    "name": "STEMMA QT port 3 (JST SH, vertical: cable leaves upward)",
+    "access": "top",
+    "x": 12.3,
+    "y": 8.82,
+    "w": 2.9,
+    "d": 6.0,
+    "h": 4.25,
+    "z_range": [
+     0.05,
+     4.3
+    ],
+    "src": "Adafruit_CAD_Parts STEP, measured in FreeCAD (PCB solid bbox, hole circles, part bboxes)"
+   },
+   {
+    "name": "STEMMA QT port 4 (JST SH, vertical: cable leaves upward)",
+    "access": "top",
+    "x": 17.38,
+    "y": 8.82,
+    "w": 2.9,
+    "d": 6.0,
+    "h": 4.25,
+    "z_range": [
+     0.05,
+     4.3
+    ],
+    "src": "Adafruit_CAD_Parts STEP, measured in FreeCAD (PCB solid bbox, hole circles, part bboxes)"
+   },
+   {
+    "name": "STEMMA QT port 5 (JST SH, vertical: cable leaves upward)",
+    "access": "top",
+    "x": 22.46,
+    "y": 8.82,
+    "w": 2.9,
+    "d": 6.0,
+    "h": 4.25,
+    "z_range": [
+     0.05,
+     4.3
+    ],
+    "src": "Adafruit_CAD_Parts STEP, measured in FreeCAD (PCB solid bbox, hole circles, part bboxes)"
+   }
+  ],
+  "step_transform_default": {
+   "translate": [
+    0.0,
+    0.0
+   ],
+   "pcb_bottom_z": 0.0
+  }
+ },
+ "adafruit-oled-1.3-938": {
+  "name": "Adafruit monochrome 1.3in 128x64 OLED, STEMMA QT (PID 938)",
+  "pcb": [
+   35.56,
+   33.02,
+   1.57
+  ],
+  "holes": [
+   {
+    "x": 2.54,
+    "y": 2.54,
+    "d": 2.5
+   },
+   {
+    "x": 33.02,
+    "y": 2.54,
+    "d": 2.5
+   },
+   {
+    "x": 2.54,
+    "y": 30.48,
+    "d": 2.5
+   },
+   {
+    "x": 33.02,
+    "y": 30.48,
+    "d": 2.5
+   }
+  ],
+  "max_component_height_top": 2.96,
+  "max_component_height_bottom": 2.0,
+  "connectors": [
+   {
+    "name": "STEMMA QT port 1 (JST SH 4-pin, horizontal)",
+    "kind": "jst-sh",
+    "edge": "left",
+    "offset": 16.51,
+    "z_center_above_pcb_top": 1.48,
+    "w": 6.0,
+    "h": 2.96,
+    "overhang": -0.44,
+    "z_range": [
+     0.0,
+     2.96
+    ],
+    "bbox_xy": [
+     0.44,
+     13.51,
+     5.39,
+     19.51
+    ],
+    "src": "Adafruit_CAD_Parts STEP, measured in FreeCAD (PCB solid bbox, hole circles, part bboxes)"
+   },
+   {
+    "name": "STEMMA QT port 2 (JST SH 4-pin, horizontal)",
+    "kind": "jst-sh",
+    "edge": "right",
+    "offset": 16.51,
+    "z_center_above_pcb_top": 1.48,
+    "w": 6.0,
+    "h": 2.96,
+    "overhang": -0.44,
+    "z_range": [
+     0.0,
+     2.96
+    ],
+    "bbox_xy": [
+     30.17,
+     13.51,
+     35.12,
+     19.51
+    ],
+    "src": "Adafruit_CAD_Parts STEP, measured in FreeCAD (PCB solid bbox, hole circles, part bboxes)"
+   }
+  ],
+  "notes": "The display glass is on the opposite side to the parts and connectors (2.0 below the PCB). STEP file: boards/step/adafruit/adafruit-938-oled-1.3.step (from https://github.com/adafruit/Adafruit_CAD_Parts). PCB 1.57 thick; holes are M2.5 clearance, 2.54 in from both edges.",
+  "source": "http://adafru.it/938 ; https://github.com/adafruit/Adafruit_CAD_Parts",
+  "confidence": "measured-from-drawing",
+  "other_features": [
+   {
+    "name": "OLED glass panel (display face, on the BOTTOM side)",
+    "access": "bottom",
+    "x": 17.78,
+    "y": 16.63,
+    "w": 34.4,
+    "d": 23.0,
+    "h": 2.0,
+    "z_range": [
+     -2.0,
+     0.0
+    ],
+    "bbox_xy": [
+     0.58,
+     5.13,
+     34.98,
+     28.13
+    ],
+    "src": "Adafruit_CAD_Parts STEP, measured in FreeCAD (PCB solid bbox, hole circles, part bboxes)",
+    "note": "glass outline only; the active area is not in the STEP. Mount the board flipped to show the display"
+   },
+   {
+    "name": "Display flex tail",
+    "access": "inside",
+    "bbox_xy": [
+     6.78,
+     2.01,
+     28.78,
+     13.01
+    ],
+    "z_range": [
+     -1.7,
+     1.85
+    ],
+    "src": "Adafruit_CAD_Parts STEP, measured in FreeCAD (PCB solid bbox, hole circles, part bboxes)"
+   }
+  ],
+  "step_transform_default": {
+   "translate": [
+    0.0,
+    0.0
+   ],
+   "pcb_bottom_z": 0.0
+  }
+ }
+}

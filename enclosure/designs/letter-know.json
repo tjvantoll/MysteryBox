@@ -1,0 +1,51 @@
+{
+  "name": "letter-know",
+  "board": {
+    "id": "notecarrier-cx-v1.7",
+    "step": "boards/step/notecarrier-cx-v1.7.step"
+  },
+  "split_above_pcb_top": 2.0,
+  "wall": 1.6,
+  "floor": 1.6,
+  "standoff": {
+    "height": 4
+  },
+  "clearance": {
+    "right": 10.0,
+    "back": 1.0
+  },
+  "cutouts": [
+    {
+      "label": "Mailbox screw 1 (opening 3.6 for M3 / #6; head sits under the CX, keep it below 3.5 mm)",
+      "face": "bottom",
+      "u": 24.0,
+      "v": 19.05,
+      "shape": "round",
+      "d": 2.0
+    },
+    {
+      "label": "Mailbox screw 2 (opening 3.6 for M3 / #6; clear of the Notecard standoff at x 49.4)",
+      "face": "bottom",
+      "u": 62.0,
+      "v": 19.05,
+      "shape": "round",
+      "d": 2.0
+    },
+    {
+      "label": "Qwiic cable down into the mailbox (opening 6 x 9, in the cable bay)",
+      "face": "bottom",
+      "u": 81.2,
+      "v": 19.05,
+      "w": 4.4,
+      "h": 7.4,
+      "r": 1.0
+    }
+  ],
+  "text": {
+    "string": "LETTER KNOW",
+    "size": 6,
+    "depth": 0.6,
+    "u": 43.1,
+    "v": 34.5
+  }
+}

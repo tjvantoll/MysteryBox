@@ -1,0 +1,27 @@
+{
+  "name": "letter-know-accel",
+  "board": {
+    "id": "adafruit-lis3dh-2809",
+    "step": "boards/step/adafruit/adafruit-2809-lis3dh.step"
+  },
+  "cutouts": [
+    {
+      "label": "Mount screw (opening 3.6 for M3 / #6; head under the board, below 3.5 mm) or use VHB tape",
+      "face": "bottom",
+      "u": 8.89,
+      "v": 12.7,
+      "shape": "round",
+      "d": 2.0
+    }
+  ],
+  "split_above_pcb_top": 2.0,
+  "wall": 1.6,
+  "floor": 1.6,
+  "standoff": {
+    "height": 4
+  },
+  "hold_down": {
+    "gap": 0.2
+  },
+  "fit_tolerance": 0.15
+}

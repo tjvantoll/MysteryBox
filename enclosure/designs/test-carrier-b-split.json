@@ -1,0 +1,32 @@
+{
+  "name": "test-carrier-b-split",
+  "board": {
+    "id": "notecarrier-b-v1.0"
+  },
+  "cutouts": [
+    {
+      "label": "antenna",
+      "face": "back",
+      "u": 35,
+      "z": 4,
+      "shape": "round",
+      "d": 6.5
+    }
+  ],
+  "vents": {
+    "count": 4,
+    "length": 18,
+    "width": 1.8,
+    "pitch": 4,
+    "u": 22.8,
+    "v": 12
+  },
+  "text": {
+    "string": "BLUES",
+    "size": 8,
+    "depth": 0.6,
+    "u": 22.8,
+    "v": 30
+  },
+  "split_above_pcb_top": 2.0
+}
