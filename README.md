@@ -1,6 +1,12 @@
 # 📦 Mystery Box
 
+Resources for the [**AI Best Practices, Put to the Test: Building an IoT Product in One Hours** webinar](https://dev.blues.io/webinars/ai-best-practices-put-to-the-test-building-an-iot-product-in-one-hour/) held on December 16th, 2026.
+
+## What We Built
+
 **Letter Know:** the smart mailbox that lets you know when the mail's in.
+
+<img src="logo.png" alt="Letter Know logo: a smiling blue mailbox holding a letter, with the tagline &quot;The mailbox that lets you know!&quot;" width="300">
 
 Letter Know sits in your mailbox and tells you when the mail arrives, so you stop walking out to an empty box.
 
@@ -24,8 +30,8 @@ Letter Know sits in your mailbox and tells you when the mail arrives, so you sto
 
 ## Hardware
 
-* Notecard Cell+WiFi
-* Notecarrier CX
+* Notecard (either a [Notecard Cellular](https://shop.blues.com/products/notecard-cellular), [Notecard Cell+WiFi](https://shop.blues.com/products/notecard-cell-wifi), or [Notecard for Skylo](https://shop.blues.com/products/notecard-for-skylo))
+* [Notecarrier CX](https://shop.blues.com/products/notecarrier-cx)
 * [Adafruit VL53L1X time-of-flight distance sensor](https://www.adafruit.com/product/3967) (STEMMA QT)
 * [Adafruit LIS3DH triple-axis accelerometer](https://www.adafruit.com/product/2809) (STEMMA QT)
 * [Adafruit SHT40 temperature and humidity sensor](https://www.adafruit.com/product/4885) (STEMMA QT)
