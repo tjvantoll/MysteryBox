@@ -39,6 +39,14 @@ LIS3DH on the door (or the box body, if the door jolts it when opened).
 
 Every sensor is optional: a missing one is logged at boot and skipped.
 
+- **Calibration guard:** an automatic "empty" baseline under 40 mm is
+  refused (something is on the sensor), and calibration retries on each
+  check until the sensor has a clear view.
+- **OLED power glitches:** switching between USB and battery power can upset
+  the SSD1306's settings while everything else keeps running, which leaves
+  the screen dark. Every redraw (15 s) resends the panel configuration, so
+  the display recovers on its own.
+
 ## Notehub data
 
 `mail.qo` (synced immediately):

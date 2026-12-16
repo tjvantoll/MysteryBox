@@ -45,6 +45,13 @@ void sensors_init(void)
     LOG_INF("LIS3DH accelerometer:   %s", have_accel ? "ready" : "NOT FOUND");
     LOG_INF("SHT40 temp/humidity:    %s", have_env ? "ready" : "NOT FOUND");
 
+    if (have_accel) {
+        int32_t a[3];
+        if (sensors_read_accel_mg(a) == 0) {
+            LOG_INF("LIS3DH at rest: x=%d y=%d z=%d mg", a[0], a[1], a[2]);
+        }
+    }
+
     if (have_tof) {
         struct sensor_value mode = { .val1 = TOF_DISTANCE_MODE_SHORT };
         note_platform_i2c_lock();

@@ -29,6 +29,10 @@ LOG_MODULE_REGISTER(mailbox, LOG_LEVEL_INF);
 #define SETTINGS_CHECK_MS (60 * MSEC_PER_SEC)
 // The first conditions report goes out shortly after boot.
 #define FIRST_REPORT_MS (20 * MSEC_PER_SEC)
+// An automatic "empty box" baseline shorter than this means something is
+// sitting on the sensor, not that the box floor is that close: with it, no
+// mail could ever be detected. Wait for a clear reading instead.
+#define MIN_CALIBRATION_MM 40
 // Alerts clear only once the reading falls this far below the threshold,
 // so a value hovering at the threshold doesn't send alert after alert.
 #define HOT_HYSTERESIS_C   2.0f
@@ -95,6 +99,11 @@ static void calibrate_if_needed(int32_t distance_mm)
     if (cfg.empty_mm > 0) {
         empty_mm = cfg.empty_mm;
     } else if (empty_mm == 0) {
+        if (distance_mm < MIN_CALIBRATION_MM) {
+            LOG_WRN("not calibrating: %d mm is too close (something on the sensor?)",
+                    distance_mm);
+            return;
+        }
         empty_mm = distance_mm;
         LOG_INF("calibrated empty box at %d mm (set env var empty_mm to pin it)",
                 empty_mm);
