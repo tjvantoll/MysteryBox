@@ -25,7 +25,7 @@ Letter Know sits in your mailbox and tells you when the mail arrives, so you sto
 ## Hardware
 
 * Notecard Cell+WiFi
-* Notecarrier CX?
+* Notecarrier CX
 * [Adafruit VL53L1X time-of-flight distance sensor](https://www.adafruit.com/product/3967) (STEMMA QT)
 * [Adafruit LIS3DH triple-axis accelerometer](https://www.adafruit.com/product/2809) (STEMMA QT)
 * [Adafruit SHT40 temperature and humidity sensor](https://www.adafruit.com/product/4885) (STEMMA QT)
@@ -38,3 +38,5 @@ Letter Know sits in your mailbox and tells you when the mail arrives, so you sto
 * [Impeccable](https://impeccable.style): agent skill for designing the marketing site. It's in `.claude/skills/impeccable`.
 * [Blues Expert MCP](https://dev.blues.io/tools-and-sdks/generative-ai-tools/blues-expert-mcp/): firmware guidance, Notecard API request validation, and Blues docs search. Server URL: `https://mcp.blues.io/expert/mcp`
 * [Notehub MCP](https://dev.blues.io/tools-and-sdks/generative-ai-tools/notehub-mcp/): access to our Notehub project, devices, and events. Needs a Notehub sign-in. Server URL: `https://mcp.notehub.io/mcp`
+* [ChatGPT](https://chatgpt.com): image generation.
+* [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/): image generation.
