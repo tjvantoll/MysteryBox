@@ -16,6 +16,12 @@ Letter Know sits in your mailbox and tells you when the mail arrives, so you sto
 * Notehub ProductUID: `com.blues.mysterybox`
 * <https://notehub.io/project/app:a3e1c773-da1b-4cf9-8d13-32a0575b1e44>
 
+## In this repo
+
+* [`firmware/`](firmware/): Zephyr firmware for the mailbox
+* [`dashboard/`](dashboard/): web dashboard that reads the mailbox's data from the Notehub API
+* [`marketing/`](marketing/): marketing site
+
 ## Hardware
 
 * Notecard Cell+WiFi
