@@ -1,0 +1,16 @@
+# West manifest for a fresh workspace: `west init -l firmware && west update`.
+manifest:
+  projects:
+    - name: zephyr
+      revision: v4.5.0
+      url: https://github.com/zephyrproject-rtos/zephyr
+      import:
+        name-allowlist:
+          - cmsis_6
+          - hal_stm32
+          - hal_st
+    - name: note-zephyr
+      path: modules/note-zephyr
+      revision: v1.4.0
+      submodules: true
+      url: https://github.com/blues/note-zephyr
