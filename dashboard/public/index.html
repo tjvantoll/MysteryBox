@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Letter Know dashboard</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <p class="name">Letter Know</p>
+    <div class="controls">
+      <label id="device-label" hidden>Mailbox <select id="device"></select></label>
+      <fieldset id="range">
+        <legend class="sr">Time range</legend>
+        <label><input type="radio" name="hours" value="1"><span>1 hour</span></label>
+        <label><input type="radio" name="hours" value="24" checked><span>24 hours</span></label>
+        <label><input type="radio" name="hours" value="168"><span>7 days</span></label>
+        <label><input type="radio" name="hours" value="720"><span>30 days</span></label>
+      </fieldset>
+      <button id="refresh" type="button">Refresh</button>
+    </div>
+  </div>
+  <h1 id="state" aria-live="polite">Checking the mailbox…</h1>
+  <p id="state-detail"></p>
+  <p id="error" role="alert" hidden></p>
+</header>
+
+<main id="main" hidden>
+  <dl id="stats"></dl>
+  <p id="truncated" hidden>There are more events in this range than the dashboard loads. The oldest are missing.</p>
+
+  <section aria-labelledby="h-activity">
+    <h2 id="h-activity">Mail activity</h2>
+    <div class="scroll" tabindex="0" role="region" aria-labelledby="h-activity">
+      <table id="events">
+        <thead><tr><th>When</th><th>What happened</th><th>In the box after</th><th class="num">Distance</th><th class="num">Empty box</th><th>Door motion</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-readings">
+    <h2 id="h-readings">Inside the box</h2>
+    <div id="charts"></div>
+    <details>
+      <summary>Show readings as a table</summary>
+      <p id="readings-note"></p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Readings">
+        <table id="readings">
+          <thead><tr><th>When</th><th class="num">Temperature</th><th class="num">Humidity</th><th class="num">Distance</th><th>Mail</th><th>Alert</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <section aria-labelledby="h-settings">
+    <h2 id="h-settings">Device settings</h2>
+    <p>Environment variables this mailbox gets from Notehub. Change them there.</p>
+    <div class="scroll"><table id="settings">
+      <thead><tr><th>Setting</th><th>Variable</th><th class="num">Value</th><th>Source</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+  </section>
+</main>
+<footer id="updated"></footer>
+</body>
+</html>
